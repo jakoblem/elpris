@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T15:12:21Z",
+  "generated_at": "2026-12-03T19:45:11Z",
   "source": "Danmarks Nationalbank",
   "source_url": "https://www.nationalbanken.dk/api/currencyratesxml?lang=da",
-  "rate_date": "2026-12-02",
-  "sek_dkk": 0.6656,
+  "rate_date": "2026-12-03",
+  "sek_dkk": 0.6659,
   "quoted_as": "DKK per SEK",
   "indicative": true
 }
