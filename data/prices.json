@@ -1,2316 +1,3468 @@
 {
-  "generated_at": "2026-12-07T23:53:55Z",
+  "generated_at": "2026-12-08T22:11:03Z",
   "source": "Energinet Energi Data Service / DayAheadPrices",
   "unit": "ore_per_kwh",
   "areas": {
     "DK1": [
       {
         "time_utc": "2026-12-06T23:00:00Z",
-        "price_ore_kwh": 191.8121
+        "price_ore_kwh": 191.8198
       },
       {
         "time_utc": "2026-12-06T23:15:00Z",
-        "price_ore_kwh": 189.6374
+        "price_ore_kwh": 189.645
       },
       {
         "time_utc": "2026-12-06T23:30:00Z",
-        "price_ore_kwh": 184.8845
+        "price_ore_kwh": 184.8919
       },
       {
         "time_utc": "2026-12-06T23:45:00Z",
-        "price_ore_kwh": 183.0237
+        "price_ore_kwh": 183.031
       },
       {
         "time_utc": "2026-12-07T00:00:00Z",
-        "price_ore_kwh": 188.21
+        "price_ore_kwh": 188.2176
       },
       {
         "time_utc": "2026-12-07T00:15:00Z",
-        "price_ore_kwh": 181.9924
+        "price_ore_kwh": 181.9997
       },
       {
         "time_utc": "2026-12-07T00:30:00Z",
-        "price_ore_kwh": 182.2689
+        "price_ore_kwh": 182.2762
       },
       {
         "time_utc": "2026-12-07T00:45:00Z",
-        "price_ore_kwh": 180.4305
+        "price_ore_kwh": 180.4378
       },
       {
         "time_utc": "2026-12-07T01:00:00Z",
-        "price_ore_kwh": 183.9205
+        "price_ore_kwh": 183.9278
       },
       {
         "time_utc": "2026-12-07T01:15:00Z",
-        "price_ore_kwh": 176.6716
+        "price_ore_kwh": 176.6787
       },
       {
         "time_utc": "2026-12-07T01:30:00Z",
-        "price_ore_kwh": 179.5636
+        "price_ore_kwh": 179.5709
       },
       {
         "time_utc": "2026-12-07T01:45:00Z",
-        "price_ore_kwh": 176.7911
+        "price_ore_kwh": 176.7982
       },
       {
         "time_utc": "2026-12-07T02:00:00Z",
-        "price_ore_kwh": 178.6968
+        "price_ore_kwh": 178.7039
       },
       {
         "time_utc": "2026-12-07T02:15:00Z",
-        "price_ore_kwh": 178.622
+        "price_ore_kwh": 178.6292
       },
       {
         "time_utc": "2026-12-07T02:30:00Z",
-        "price_ore_kwh": 177.3965
+        "price_ore_kwh": 177.4036
       },
       {
         "time_utc": "2026-12-07T02:45:00Z",
-        "price_ore_kwh": 175.4833
+        "price_ore_kwh": 175.4904
       },
       {
         "time_utc": "2026-12-07T03:00:00Z",
-        "price_ore_kwh": 178.8014
+        "price_ore_kwh": 178.8086
       },
       {
         "time_utc": "2026-12-07T03:15:00Z",
-        "price_ore_kwh": 177.4861
+        "price_ore_kwh": 177.4932
       },
       {
         "time_utc": "2026-12-07T03:30:00Z",
-        "price_ore_kwh": 171.3582
+        "price_ore_kwh": 171.3651
       },
       {
         "time_utc": "2026-12-07T03:45:00Z",
-        "price_ore_kwh": 171.3731
+        "price_ore_kwh": 171.38
       },
       {
         "time_utc": "2026-12-07T04:00:00Z",
-        "price_ore_kwh": 180.8117
+        "price_ore_kwh": 180.8189
       },
       {
         "time_utc": "2026-12-07T04:15:00Z",
-        "price_ore_kwh": 182.8518
+        "price_ore_kwh": 182.8591
       },
       {
         "time_utc": "2026-12-07T04:30:00Z",
-        "price_ore_kwh": 188.5239
+        "price_ore_kwh": 188.5315
       },
       {
         "time_utc": "2026-12-07T04:45:00Z",
-        "price_ore_kwh": 192.5519
+        "price_ore_kwh": 192.5596
       },
       {
         "time_utc": "2026-12-07T05:00:00Z",
-        "price_ore_kwh": 176.1111
+        "price_ore_kwh": 176.1181
       },
       {
         "time_utc": "2026-12-07T05:15:00Z",
-        "price_ore_kwh": 164.8566
+        "price_ore_kwh": 164.8632
       },
       {
         "time_utc": "2026-12-07T05:30:00Z",
-        "price_ore_kwh": 198.0073
+        "price_ore_kwh": 198.0152
       },
       {
         "time_utc": "2026-12-07T05:45:00Z",
-        "price_ore_kwh": 199.2702
+        "price_ore_kwh": 199.2782
       },
       {
         "time_utc": "2026-12-07T06:00:00Z",
-        "price_ore_kwh": 198.3062
+        "price_ore_kwh": 198.3141
       },
       {
         "time_utc": "2026-12-07T06:15:00Z",
-        "price_ore_kwh": 198.3286
+        "price_ore_kwh": 198.3366
       },
       {
         "time_utc": "2026-12-07T06:30:00Z",
-        "price_ore_kwh": 252.6057
+        "price_ore_kwh": 252.6159
       },
       {
         "time_utc": "2026-12-07T06:45:00Z",
-        "price_ore_kwh": 275.7275
+        "price_ore_kwh": 275.7386
       },
       {
         "time_utc": "2026-12-07T07:00:00Z",
-        "price_ore_kwh": 491.6179
+        "price_ore_kwh": 491.6376
       },
       {
         "time_utc": "2026-12-07T07:15:00Z",
-        "price_ore_kwh": 520.5612
+        "price_ore_kwh": 520.5821
       },
       {
         "time_utc": "2026-12-07T07:30:00Z",
-        "price_ore_kwh": 525.9717
+        "price_ore_kwh": 525.9928
       },
       {
         "time_utc": "2026-12-07T07:45:00Z",
-        "price_ore_kwh": 519.3431
+        "price_ore_kwh": 519.3639
       },
       {
         "time_utc": "2026-12-07T08:00:00Z",
-        "price_ore_kwh": 480.042
+        "price_ore_kwh": 480.0613
       },
       {
         "time_utc": "2026-12-07T08:15:00Z",
-        "price_ore_kwh": 440.5392
+        "price_ore_kwh": 440.5569
       },
       {
         "time_utc": "2026-12-07T08:30:00Z",
-        "price_ore_kwh": 408.2779
+        "price_ore_kwh": 408.2943
       },
       {
         "time_utc": "2026-12-07T08:45:00Z",
-        "price_ore_kwh": 405.8267
+        "price_ore_kwh": 405.843
       },
       {
         "time_utc": "2026-12-07T09:00:00Z",
-        "price_ore_kwh": 442.9979
+        "price_ore_kwh": 443.0157
       },
       {
         "time_utc": "2026-12-07T09:15:00Z",
-        "price_ore_kwh": 364.62
+        "price_ore_kwh": 364.6347
       },
       {
         "time_utc": "2026-12-07T09:30:00Z",
-        "price_ore_kwh": 345.7131
+        "price_ore_kwh": 345.7269
       },
       {
         "time_utc": "2026-12-07T09:45:00Z",
-        "price_ore_kwh": 306.5466
+        "price_ore_kwh": 306.5589
       },
       {
         "time_utc": "2026-12-07T10:00:00Z",
-        "price_ore_kwh": 312.2037
+        "price_ore_kwh": 312.2162
       },
       {
         "time_utc": "2026-12-07T10:15:00Z",
-        "price_ore_kwh": 297.5714
+        "price_ore_kwh": 297.5833
       },
       {
         "time_utc": "2026-12-07T10:30:00Z",
-        "price_ore_kwh": 271.6995
+        "price_ore_kwh": 271.7104
       },
       {
         "time_utc": "2026-12-07T10:45:00Z",
-        "price_ore_kwh": 259.8845
+        "price_ore_kwh": 259.895
       },
       {
         "time_utc": "2026-12-07T11:00:00Z",
-        "price_ore_kwh": 259.2867
+        "price_ore_kwh": 259.2971
       },
       {
         "time_utc": "2026-12-07T11:15:00Z",
-        "price_ore_kwh": 257.934
+        "price_ore_kwh": 257.9444
       },
       {
         "time_utc": "2026-12-07T11:30:00Z",
-        "price_ore_kwh": 256.5739
+        "price_ore_kwh": 256.5842
       },
       {
         "time_utc": "2026-12-07T11:45:00Z",
-        "price_ore_kwh": 258.2554
+        "price_ore_kwh": 258.2657
       },
       {
         "time_utc": "2026-12-07T12:00:00Z",
-        "price_ore_kwh": 268.8074
+        "price_ore_kwh": 268.8182
       },
       {
         "time_utc": "2026-12-07T12:15:00Z",
-        "price_ore_kwh": 262.3731
+        "price_ore_kwh": 262.3836
       },
       {
         "time_utc": "2026-12-07T12:30:00Z",
-        "price_ore_kwh": 253.4128
+        "price_ore_kwh": 253.423
       },
       {
         "time_utc": "2026-12-07T12:45:00Z",
-        "price_ore_kwh": 229.2448
+        "price_ore_kwh": 229.254
       },
       {
         "time_utc": "2026-12-07T13:00:00Z",
-        "price_ore_kwh": 260.318
+        "price_ore_kwh": 260.3284
       },
       {
         "time_utc": "2026-12-07T13:15:00Z",
-        "price_ore_kwh": 261.4688
+        "price_ore_kwh": 261.4793
       },
       {
         "time_utc": "2026-12-07T13:30:00Z",
-        "price_ore_kwh": 259.9219
+        "price_ore_kwh": 259.9323
       },
       {
         "time_utc": "2026-12-07T13:45:00Z",
-        "price_ore_kwh": 266.2665
+        "price_ore_kwh": 266.2772
       },
       {
         "time_utc": "2026-12-07T14:00:00Z",
-        "price_ore_kwh": 298.924
+        "price_ore_kwh": 298.936
       },
       {
         "time_utc": "2026-12-07T14:15:00Z",
-        "price_ore_kwh": 278.5
+        "price_ore_kwh": 278.5112
       },
       {
         "time_utc": "2026-12-07T14:30:00Z",
-        "price_ore_kwh": 284.1422
+        "price_ore_kwh": 284.1536
       },
       {
         "time_utc": "2026-12-07T14:45:00Z",
-        "price_ore_kwh": 221.286
+        "price_ore_kwh": 221.2948
       },
       {
         "time_utc": "2026-12-07T15:00:00Z",
-        "price_ore_kwh": 274.4421
+        "price_ore_kwh": 274.4531
       },
       {
         "time_utc": "2026-12-07T15:15:00Z",
-        "price_ore_kwh": 263.3595
+        "price_ore_kwh": 263.3701
       },
       {
         "time_utc": "2026-12-07T15:30:00Z",
-        "price_ore_kwh": 268.7476
+        "price_ore_kwh": 268.7584
       },
       {
         "time_utc": "2026-12-07T15:45:00Z",
-        "price_ore_kwh": 252.5983
+        "price_ore_kwh": 252.6084
       },
       {
         "time_utc": "2026-12-07T16:00:00Z",
-        "price_ore_kwh": 217.1683
+        "price_ore_kwh": 217.177
       },
       {
         "time_utc": "2026-12-07T16:15:00Z",
-        "price_ore_kwh": 233.1682
+        "price_ore_kwh": 233.1776
       },
       {
         "time_utc": "2026-12-07T16:30:00Z",
-        "price_ore_kwh": 220.8301
+        "price_ore_kwh": 220.839
       },
       {
         "time_utc": "2026-12-07T16:45:00Z",
-        "price_ore_kwh": 215.2701
+        "price_ore_kwh": 215.2788
       },
       {
         "time_utc": "2026-12-07T17:00:00Z",
-        "price_ore_kwh": 219.597
+        "price_ore_kwh": 219.6059
       },
       {
         "time_utc": "2026-12-07T17:15:00Z",
-        "price_ore_kwh": 216.9815
+        "price_ore_kwh": 216.9902
       },
       {
         "time_utc": "2026-12-07T17:30:00Z",
-        "price_ore_kwh": 214.0894
+        "price_ore_kwh": 214.098
       },
       {
         "time_utc": "2026-12-07T17:45:00Z",
-        "price_ore_kwh": 204.9797
+        "price_ore_kwh": 204.9879
       },
       {
         "time_utc": "2026-12-07T18:00:00Z",
-        "price_ore_kwh": 186.8499
+        "price_ore_kwh": 186.8574
       },
       {
         "time_utc": "2026-12-07T18:15:00Z",
-        "price_ore_kwh": 181.0807
+        "price_ore_kwh": 181.088
       },
       {
         "time_utc": "2026-12-07T18:30:00Z",
-        "price_ore_kwh": 175.3339
+        "price_ore_kwh": 175.3409
       },
       {
         "time_utc": "2026-12-07T18:45:00Z",
-        "price_ore_kwh": 184.5557
+        "price_ore_kwh": 184.5631
       },
       {
         "time_utc": "2026-12-07T19:00:00Z",
-        "price_ore_kwh": 157.1294
+        "price_ore_kwh": 157.1357
       },
       {
         "time_utc": "2026-12-07T19:15:00Z",
-        "price_ore_kwh": 168.7202
+        "price_ore_kwh": 168.727
       },
       {
         "time_utc": "2026-12-07T19:30:00Z",
-        "price_ore_kwh": 167.8682
+        "price_ore_kwh": 167.875
       },
       {
         "time_utc": "2026-12-07T19:45:00Z",
-        "price_ore_kwh": 169.6319
+        "price_ore_kwh": 169.6387
       },
       {
         "time_utc": "2026-12-07T20:00:00Z",
-        "price_ore_kwh": 153.8562
+        "price_ore_kwh": 153.8624
       },
       {
         "time_utc": "2026-12-07T20:15:00Z",
-        "price_ore_kwh": 154.9921
+        "price_ore_kwh": 154.9983
       },
       {
         "time_utc": "2026-12-07T20:30:00Z",
-        "price_ore_kwh": 152.5484
+        "price_ore_kwh": 152.5545
       },
       {
         "time_utc": "2026-12-07T20:45:00Z",
-        "price_ore_kwh": 144.4177
+        "price_ore_kwh": 144.4235
       },
       {
         "time_utc": "2026-12-07T21:00:00Z",
-        "price_ore_kwh": 155.9188
+        "price_ore_kwh": 155.925
       },
       {
         "time_utc": "2026-12-07T21:15:00Z",
-        "price_ore_kwh": 153.2658
+        "price_ore_kwh": 153.272
       },
       {
         "time_utc": "2026-12-07T21:30:00Z",
-        "price_ore_kwh": 138.8054
+        "price_ore_kwh": 138.8109
       },
       {
         "time_utc": "2026-12-07T21:45:00Z",
-        "price_ore_kwh": 122.2599
+        "price_ore_kwh": 122.2648
       },
       {
         "time_utc": "2026-12-07T22:00:00Z",
-        "price_ore_kwh": 119.6443
+        "price_ore_kwh": 119.6491
       },
       {
         "time_utc": "2026-12-07T22:15:00Z",
-        "price_ore_kwh": 113.9573
+        "price_ore_kwh": 113.9619
       },
       {
         "time_utc": "2026-12-07T22:30:00Z",
-        "price_ore_kwh": 114.5178
+        "price_ore_kwh": 114.5224
       },
       {
         "time_utc": "2026-12-07T22:45:00Z",
-        "price_ore_kwh": 112.3057
+        "price_ore_kwh": 112.3103
       },
       {
         "time_utc": "2026-12-07T23:00:00Z",
-        "price_ore_kwh": 107.1717
+        "price_ore_kwh": 107.176
       },
       {
         "time_utc": "2026-12-07T23:15:00Z",
-        "price_ore_kwh": 110.5346
+        "price_ore_kwh": 110.5391
       },
       {
         "time_utc": "2026-12-07T23:30:00Z",
-        "price_ore_kwh": 115.2352
+        "price_ore_kwh": 115.2398
       },
       {
         "time_utc": "2026-12-07T23:45:00Z",
-        "price_ore_kwh": 115.4444
+        "price_ore_kwh": 115.4491
       },
       {
         "time_utc": "2026-12-08T00:00:00Z",
-        "price_ore_kwh": 115.5939
+        "price_ore_kwh": 115.5985
       },
       {
         "time_utc": "2026-12-08T00:15:00Z",
-        "price_ore_kwh": 111.3492
+        "price_ore_kwh": 111.3537
       },
       {
         "time_utc": "2026-12-08T00:30:00Z",
-        "price_ore_kwh": 110.3777
+        "price_ore_kwh": 110.3821
       },
       {
         "time_utc": "2026-12-08T00:45:00Z",
-        "price_ore_kwh": 108.345
+        "price_ore_kwh": 108.3494
       },
       {
         "time_utc": "2026-12-08T01:00:00Z",
-        "price_ore_kwh": 113.6061
+        "price_ore_kwh": 113.6106
       },
       {
         "time_utc": "2026-12-08T01:15:00Z",
-        "price_ore_kwh": 108.8756
+        "price_ore_kwh": 108.88
       },
       {
         "time_utc": "2026-12-08T01:30:00Z",
-        "price_ore_kwh": 112.7541
+        "price_ore_kwh": 112.7587
       },
       {
         "time_utc": "2026-12-08T01:45:00Z",
-        "price_ore_kwh": 111.3492
+        "price_ore_kwh": 111.3537
       },
       {
         "time_utc": "2026-12-08T02:00:00Z",
-        "price_ore_kwh": 113.1726
+        "price_ore_kwh": 113.1772
       },
       {
         "time_utc": "2026-12-08T02:15:00Z",
-        "price_ore_kwh": 116.0722
+        "price_ore_kwh": 116.0769
       },
       {
         "time_utc": "2026-12-08T02:30:00Z",
-        "price_ore_kwh": 113.5239
+        "price_ore_kwh": 113.5284
       },
       {
         "time_utc": "2026-12-08T02:45:00Z",
-        "price_ore_kwh": 110.6617
+        "price_ore_kwh": 110.6661
       },
       {
         "time_utc": "2026-12-08T03:00:00Z",
-        "price_ore_kwh": 119.3454
+        "price_ore_kwh": 119.3502
       },
       {
         "time_utc": "2026-12-08T03:15:00Z",
-        "price_ore_kwh": 120.2646
+        "price_ore_kwh": 120.2694
       },
       {
         "time_utc": "2026-12-08T03:30:00Z",
-        "price_ore_kwh": 120.5336
+        "price_ore_kwh": 120.5385
       },
       {
         "time_utc": "2026-12-08T03:45:00Z",
-        "price_ore_kwh": 122.9474
+        "price_ore_kwh": 122.9524
       },
       {
         "time_utc": "2026-12-08T04:00:00Z",
-        "price_ore_kwh": 116.67
+        "price_ore_kwh": 116.6747
       },
       {
         "time_utc": "2026-12-08T04:15:00Z",
-        "price_ore_kwh": 119.9507
+        "price_ore_kwh": 119.9555
       },
       {
         "time_utc": "2026-12-08T04:30:00Z",
-        "price_ore_kwh": 129.6209
+        "price_ore_kwh": 129.6261
       },
       {
         "time_utc": "2026-12-08T04:45:00Z",
-        "price_ore_kwh": 139.2164
+        "price_ore_kwh": 139.222
       },
       {
         "time_utc": "2026-12-08T05:00:00Z",
-        "price_ore_kwh": 113.1203
+        "price_ore_kwh": 113.1249
       },
       {
         "time_utc": "2026-12-08T05:15:00Z",
-        "price_ore_kwh": 130.443
+        "price_ore_kwh": 130.4482
       },
       {
         "time_utc": "2026-12-08T05:30:00Z",
-        "price_ore_kwh": 127.7825
+        "price_ore_kwh": 127.7877
       },
       {
         "time_utc": "2026-12-08T05:45:00Z",
-        "price_ore_kwh": 144.866
+        "price_ore_kwh": 144.8719
       },
       {
         "time_utc": "2026-12-08T06:00:00Z",
-        "price_ore_kwh": 139.889
+        "price_ore_kwh": 139.8946
       },
       {
         "time_utc": "2026-12-08T06:15:00Z",
-        "price_ore_kwh": 150.1047
+        "price_ore_kwh": 150.1107
       },
       {
         "time_utc": "2026-12-08T06:30:00Z",
-        "price_ore_kwh": 165.1555
+        "price_ore_kwh": 165.1621
       },
       {
         "time_utc": "2026-12-08T06:45:00Z",
-        "price_ore_kwh": 170.4689
+        "price_ore_kwh": 170.4757
       },
       {
         "time_utc": "2026-12-08T07:00:00Z",
-        "price_ore_kwh": 189.2189
+        "price_ore_kwh": 189.2265
       },
       {
         "time_utc": "2026-12-08T07:15:00Z",
-        "price_ore_kwh": 191.969
+        "price_ore_kwh": 191.9767
       },
       {
         "time_utc": "2026-12-08T07:30:00Z",
-        "price_ore_kwh": 199.7933
+        "price_ore_kwh": 199.8014
       },
       {
         "time_utc": "2026-12-08T07:45:00Z",
-        "price_ore_kwh": 220.1949
+        "price_ore_kwh": 220.2037
       },
       {
         "time_utc": "2026-12-08T08:00:00Z",
-        "price_ore_kwh": 212.8937
+        "price_ore_kwh": 212.9022
       },
       {
         "time_utc": "2026-12-08T08:15:00Z",
-        "price_ore_kwh": 224.7161
+        "price_ore_kwh": 224.7251
       },
       {
         "time_utc": "2026-12-08T08:30:00Z",
-        "price_ore_kwh": 226.2332
+        "price_ore_kwh": 226.2422
       },
       {
         "time_utc": "2026-12-08T08:45:00Z",
-        "price_ore_kwh": 224.9328
+        "price_ore_kwh": 224.9419
       },
       {
         "time_utc": "2026-12-08T09:00:00Z",
-        "price_ore_kwh": 233.6016
+        "price_ore_kwh": 233.611
       },
       {
         "time_utc": "2026-12-08T09:15:00Z",
-        "price_ore_kwh": 235.1037
+        "price_ore_kwh": 235.1132
       },
       {
         "time_utc": "2026-12-08T09:30:00Z",
-        "price_ore_kwh": 229.4541
+        "price_ore_kwh": 229.4633
       },
       {
         "time_utc": "2026-12-08T09:45:00Z",
-        "price_ore_kwh": 228.505
+        "price_ore_kwh": 228.5141
       },
       {
         "time_utc": "2026-12-08T10:00:00Z",
-        "price_ore_kwh": 231.0832
+        "price_ore_kwh": 231.0925
       },
       {
         "time_utc": "2026-12-08T10:15:00Z",
-        "price_ore_kwh": 226.6218
+        "price_ore_kwh": 226.6309
       },
       {
         "time_utc": "2026-12-08T10:30:00Z",
-        "price_ore_kwh": 224.193
+        "price_ore_kwh": 224.202
       },
       {
         "time_utc": "2026-12-08T10:45:00Z",
-        "price_ore_kwh": 224.193
+        "price_ore_kwh": 224.202
       },
       {
         "time_utc": "2026-12-08T11:00:00Z",
-        "price_ore_kwh": 226.6367
+        "price_ore_kwh": 226.6458
       },
       {
         "time_utc": "2026-12-08T11:15:00Z",
-        "price_ore_kwh": 221.839
+        "price_ore_kwh": 221.8479
       },
       {
         "time_utc": "2026-12-08T11:30:00Z",
-        "price_ore_kwh": 224.1183
+        "price_ore_kwh": 224.1273
       },
       {
         "time_utc": "2026-12-08T11:45:00Z",
-        "price_ore_kwh": 221.8689
+        "price_ore_kwh": 221.8778
       },
       {
         "time_utc": "2026-12-08T12:00:00Z",
-        "price_ore_kwh": 224.193
+        "price_ore_kwh": 224.202
       },
       {
         "time_utc": "2026-12-08T12:15:00Z",
-        "price_ore_kwh": 223.371
+        "price_ore_kwh": 223.3799
       },
       {
         "time_utc": "2026-12-08T12:30:00Z",
-        "price_ore_kwh": 224.1407
+        "price_ore_kwh": 224.1497
       },
       {
         "time_utc": "2026-12-08T12:45:00Z",
-        "price_ore_kwh": 223.3859
+        "price_ore_kwh": 223.3949
       },
       {
         "time_utc": "2026-12-08T13:00:00Z",
-        "price_ore_kwh": 216.7124
+        "price_ore_kwh": 216.7211
       },
       {
         "time_utc": "2026-12-08T13:15:00Z",
-        "price_ore_kwh": 223.9613
+        "price_ore_kwh": 223.9703
       },
       {
         "time_utc": "2026-12-08T13:30:00Z",
-        "price_ore_kwh": 240.0883
+        "price_ore_kwh": 240.0979
       },
       {
         "time_utc": "2026-12-08T13:45:00Z",
-        "price_ore_kwh": 250.0574
+        "price_ore_kwh": 250.0674
       },
       {
         "time_utc": "2026-12-08T14:00:00Z",
-        "price_ore_kwh": 227.1822
+        "price_ore_kwh": 227.1914
       },
       {
         "time_utc": "2026-12-08T14:15:00Z",
-        "price_ore_kwh": 242.3227
+        "price_ore_kwh": 242.3325
       },
       {
         "time_utc": "2026-12-08T14:30:00Z",
-        "price_ore_kwh": 253.5997
+        "price_ore_kwh": 253.6098
       },
       {
         "time_utc": "2026-12-08T14:45:00Z",
-        "price_ore_kwh": 259.2493
+        "price_ore_kwh": 259.2597
       },
       {
         "time_utc": "2026-12-08T15:00:00Z",
-        "price_ore_kwh": 239.879
+        "price_ore_kwh": 239.8887
       },
       {
         "time_utc": "2026-12-08T15:15:00Z",
-        "price_ore_kwh": 244.4451
+        "price_ore_kwh": 244.4549
       },
       {
         "time_utc": "2026-12-08T15:30:00Z",
-        "price_ore_kwh": 261.6482
+        "price_ore_kwh": 261.6587
       },
       {
         "time_utc": "2026-12-08T15:45:00Z",
-        "price_ore_kwh": 268.0377
+        "price_ore_kwh": 268.0484
       },
       {
         "time_utc": "2026-12-08T16:00:00Z",
-        "price_ore_kwh": 256.0583
+        "price_ore_kwh": 256.0686
       },
       {
         "time_utc": "2026-12-08T16:15:00Z",
-        "price_ore_kwh": 256.8579
+        "price_ore_kwh": 256.8682
       },
       {
         "time_utc": "2026-12-08T16:30:00Z",
-        "price_ore_kwh": 258.4198
+        "price_ore_kwh": 258.4302
       },
       {
         "time_utc": "2026-12-08T16:45:00Z",
-        "price_ore_kwh": 262.6496
+        "price_ore_kwh": 262.6601
       },
       {
         "time_utc": "2026-12-08T17:00:00Z",
-        "price_ore_kwh": 261.4912
+        "price_ore_kwh": 261.5017
       },
       {
         "time_utc": "2026-12-08T17:15:00Z",
-        "price_ore_kwh": 265.5192
+        "price_ore_kwh": 265.5299
       },
       {
         "time_utc": "2026-12-08T17:30:00Z",
-        "price_ore_kwh": 265.026
+        "price_ore_kwh": 265.0367
       },
       {
         "time_utc": "2026-12-08T17:45:00Z",
-        "price_ore_kwh": 265.2801
+        "price_ore_kwh": 265.2908
       },
       {
         "time_utc": "2026-12-08T18:00:00Z",
-        "price_ore_kwh": 256.5814
+        "price_ore_kwh": 256.5917
       },
       {
         "time_utc": "2026-12-08T18:15:00Z",
-        "price_ore_kwh": 252.3367
+        "price_ore_kwh": 252.3468
       },
       {
         "time_utc": "2026-12-08T18:30:00Z",
-        "price_ore_kwh": 250.6179
+        "price_ore_kwh": 250.6279
       },
       {
         "time_utc": "2026-12-08T18:45:00Z",
-        "price_ore_kwh": 241.9566
+        "price_ore_kwh": 241.9663
       },
       {
         "time_utc": "2026-12-08T19:00:00Z",
-        "price_ore_kwh": 243.922
+        "price_ore_kwh": 243.9318
       },
       {
         "time_utc": "2026-12-08T19:15:00Z",
-        "price_ore_kwh": 234.5507
+        "price_ore_kwh": 234.5601
       },
       {
         "time_utc": "2026-12-08T19:30:00Z",
-        "price_ore_kwh": 223.7073
+        "price_ore_kwh": 223.7162
       },
       {
         "time_utc": "2026-12-08T19:45:00Z",
-        "price_ore_kwh": 206.6611
+        "price_ore_kwh": 206.6694
       },
       {
         "time_utc": "2026-12-08T20:00:00Z",
-        "price_ore_kwh": 213.357
+        "price_ore_kwh": 213.3656
       },
       {
         "time_utc": "2026-12-08T20:15:00Z",
-        "price_ore_kwh": 194.6967
+        "price_ore_kwh": 194.7045
       },
       {
         "time_utc": "2026-12-08T20:30:00Z",
-        "price_ore_kwh": 176.5445
+        "price_ore_kwh": 176.5516
       },
       {
         "time_utc": "2026-12-08T20:45:00Z",
-        "price_ore_kwh": 162.0691
+        "price_ore_kwh": 162.0756
       },
       {
         "time_utc": "2026-12-08T21:00:00Z",
-        "price_ore_kwh": 178.0989
+        "price_ore_kwh": 178.1061
       },
       {
         "time_utc": "2026-12-08T21:15:00Z",
-        "price_ore_kwh": 161.972
+        "price_ore_kwh": 161.9785
       },
       {
         "time_utc": "2026-12-08T21:30:00Z",
-        "price_ore_kwh": 158.7361
+        "price_ore_kwh": 158.7425
       },
       {
         "time_utc": "2026-12-08T21:45:00Z",
-        "price_ore_kwh": 157.6899
+        "price_ore_kwh": 157.6962
       },
       {
         "time_utc": "2026-12-08T22:00:00Z",
-        "price_ore_kwh": 163.3396
+        "price_ore_kwh": 163.3461
       },
       {
         "time_utc": "2026-12-08T22:15:00Z",
-        "price_ore_kwh": 156.8529
+        "price_ore_kwh": 156.8592
       },
       {
         "time_utc": "2026-12-08T22:30:00Z",
-        "price_ore_kwh": 144.5447
+        "price_ore_kwh": 144.5505
       },
       {
         "time_utc": "2026-12-08T22:45:00Z",
-        "price_ore_kwh": 139.0669
+        "price_ore_kwh": 139.0725
+      },
+      {
+        "time_utc": "2026-12-08T23:00:00Z",
+        "price_ore_kwh": 157.7411
+      },
+      {
+        "time_utc": "2026-12-08T23:15:00Z",
+        "price_ore_kwh": 146.8673
+      },
+      {
+        "time_utc": "2026-12-08T23:30:00Z",
+        "price_ore_kwh": 146.1648
+      },
+      {
+        "time_utc": "2026-12-08T23:45:00Z",
+        "price_ore_kwh": 139.207
+      },
+      {
+        "time_utc": "2026-12-09T00:00:00Z",
+        "price_ore_kwh": 148.631
+      },
+      {
+        "time_utc": "2026-12-09T00:15:00Z",
+        "price_ore_kwh": 138.781
+      },
+      {
+        "time_utc": "2026-12-09T00:30:00Z",
+        "price_ore_kwh": 137.533
+      },
+      {
+        "time_utc": "2026-12-09T00:45:00Z",
+        "price_ore_kwh": 135.5301
+      },
+      {
+        "time_utc": "2026-12-09T01:00:00Z",
+        "price_ore_kwh": 133.5721
+      },
+      {
+        "time_utc": "2026-12-09T01:15:00Z",
+        "price_ore_kwh": 130.777
+      },
+      {
+        "time_utc": "2026-12-09T01:30:00Z",
+        "price_ore_kwh": 128.2734
+      },
+      {
+        "time_utc": "2026-12-09T01:45:00Z",
+        "price_ore_kwh": 124.4994
+      },
+      {
+        "time_utc": "2026-12-09T02:00:00Z",
+        "price_ore_kwh": 121.4726
+      },
+      {
+        "time_utc": "2026-12-09T02:15:00Z",
+        "price_ore_kwh": 119.7239
+      },
+      {
+        "time_utc": "2026-12-09T02:30:00Z",
+        "price_ore_kwh": 121.3755
+      },
+      {
+        "time_utc": "2026-12-09T02:45:00Z",
+        "price_ore_kwh": 118.005
+      },
+      {
+        "time_utc": "2026-12-09T03:00:00Z",
+        "price_ore_kwh": 121.1214
+      },
+      {
+        "time_utc": "2026-12-09T03:15:00Z",
+        "price_ore_kwh": 118.3936
+      },
+      {
+        "time_utc": "2026-12-09T03:30:00Z",
+        "price_ore_kwh": 117.2651
+      },
+      {
+        "time_utc": "2026-12-09T03:45:00Z",
+        "price_ore_kwh": 116.2861
+      },
+      {
+        "time_utc": "2026-12-09T04:00:00Z",
+        "price_ore_kwh": 120.7627
+      },
+      {
+        "time_utc": "2026-12-09T04:15:00Z",
+        "price_ore_kwh": 121.1139
+      },
+      {
+        "time_utc": "2026-12-09T04:30:00Z",
+        "price_ore_kwh": 120.7701
+      },
+      {
+        "time_utc": "2026-12-09T04:45:00Z",
+        "price_ore_kwh": 120.658
+      },
+      {
+        "time_utc": "2026-12-09T05:00:00Z",
+        "price_ore_kwh": 119.6491
+      },
+      {
+        "time_utc": "2026-12-09T05:15:00Z",
+        "price_ore_kwh": 127.13
+      },
+      {
+        "time_utc": "2026-12-09T05:30:00Z",
+        "price_ore_kwh": 135.8365
+      },
+      {
+        "time_utc": "2026-12-09T05:45:00Z",
+        "price_ore_kwh": 140.5223
+      },
+      {
+        "time_utc": "2026-12-09T06:00:00Z",
+        "price_ore_kwh": 149.9463
+      },
+      {
+        "time_utc": "2026-12-09T06:15:00Z",
+        "price_ore_kwh": 157.4944
+      },
+      {
+        "time_utc": "2026-12-09T06:30:00Z",
+        "price_ore_kwh": 155.7457
+      },
+      {
+        "time_utc": "2026-12-09T06:45:00Z",
+        "price_ore_kwh": 151.7399
+      },
+      {
+        "time_utc": "2026-12-09T07:00:00Z",
+        "price_ore_kwh": 158.5258
+      },
+      {
+        "time_utc": "2026-12-09T07:15:00Z",
+        "price_ore_kwh": 156.2912
+      },
+      {
+        "time_utc": "2026-12-09T07:30:00Z",
+        "price_ore_kwh": 159.2955
+      },
+      {
+        "time_utc": "2026-12-09T07:45:00Z",
+        "price_ore_kwh": 158.2268
+      },
+      {
+        "time_utc": "2026-12-09T08:00:00Z",
+        "price_ore_kwh": 161.0069
+      },
+      {
+        "time_utc": "2026-12-09T08:15:00Z",
+        "price_ore_kwh": 161.56
+      },
+      {
+        "time_utc": "2026-12-09T08:30:00Z",
+        "price_ore_kwh": 162.6585
+      },
+      {
+        "time_utc": "2026-12-09T08:45:00Z",
+        "price_ore_kwh": 163.6376
+      },
+      {
+        "time_utc": "2026-12-09T09:00:00Z",
+        "price_ore_kwh": 165.4088
+      },
+      {
+        "time_utc": "2026-12-09T09:15:00Z",
+        "price_ore_kwh": 163.3312
+      },
+      {
+        "time_utc": "2026-12-09T09:30:00Z",
+        "price_ore_kwh": 161.2237
+      },
+      {
+        "time_utc": "2026-12-09T09:45:00Z",
+        "price_ore_kwh": 157.3823
+      },
+      {
+        "time_utc": "2026-12-09T10:00:00Z",
+        "price_ore_kwh": 161.1116
+      },
+      {
+        "time_utc": "2026-12-09T10:15:00Z",
+        "price_ore_kwh": 161.418
+      },
+      {
+        "time_utc": "2026-12-09T10:30:00Z",
+        "price_ore_kwh": 157.1282
+      },
+      {
+        "time_utc": "2026-12-09T10:45:00Z",
+        "price_ore_kwh": 155.0133
+      },
+      {
+        "time_utc": "2026-12-09T11:00:00Z",
+        "price_ore_kwh": 160.0728
+      },
+      {
+        "time_utc": "2026-12-09T11:15:00Z",
+        "price_ore_kwh": 155.499
+      },
+      {
+        "time_utc": "2026-12-09T11:30:00Z",
+        "price_ore_kwh": 150.5591
+      },
+      {
+        "time_utc": "2026-12-09T11:45:00Z",
+        "price_ore_kwh": 148.6385
+      },
+      {
+        "time_utc": "2026-12-09T12:00:00Z",
+        "price_ore_kwh": 152.3303
+      },
+      {
+        "time_utc": "2026-12-09T12:15:00Z",
+        "price_ore_kwh": 148.7954
+      },
+      {
+        "time_utc": "2026-12-09T12:30:00Z",
+        "price_ore_kwh": 147.3456
+      },
+      {
+        "time_utc": "2026-12-09T12:45:00Z",
+        "price_ore_kwh": 146.0228
+      },
+      {
+        "time_utc": "2026-12-09T13:00:00Z",
+        "price_ore_kwh": 147.4128
+      },
+      {
+        "time_utc": "2026-12-09T13:15:00Z",
+        "price_ore_kwh": 147.4502
+      },
+      {
+        "time_utc": "2026-12-09T13:30:00Z",
+        "price_ore_kwh": 147.4577
+      },
+      {
+        "time_utc": "2026-12-09T13:45:00Z",
+        "price_ore_kwh": 147.8687
+      },
+      {
+        "time_utc": "2026-12-09T14:00:00Z",
+        "price_ore_kwh": 146.6505
+      },
+      {
+        "time_utc": "2026-12-09T14:15:00Z",
+        "price_ore_kwh": 147.5698
+      },
+      {
+        "time_utc": "2026-12-09T14:30:00Z",
+        "price_ore_kwh": 147.2409
+      },
+      {
+        "time_utc": "2026-12-09T14:45:00Z",
+        "price_ore_kwh": 148.5712
+      },
+      {
+        "time_utc": "2026-12-09T15:00:00Z",
+        "price_ore_kwh": 148.8701
+      },
+      {
+        "time_utc": "2026-12-09T15:15:00Z",
+        "price_ore_kwh": 150.0808
+      },
+      {
+        "time_utc": "2026-12-09T15:30:00Z",
+        "price_ore_kwh": 153.3392
+      },
+      {
+        "time_utc": "2026-12-09T15:45:00Z",
+        "price_ore_kwh": 157.1208
+      },
+      {
+        "time_utc": "2026-12-09T16:00:00Z",
+        "price_ore_kwh": 152.8011
+      },
+      {
+        "time_utc": "2026-12-09T16:15:00Z",
+        "price_ore_kwh": 162.3297
+      },
+      {
+        "time_utc": "2026-12-09T16:30:00Z",
+        "price_ore_kwh": 165.0874
+      },
+      {
+        "time_utc": "2026-12-09T16:45:00Z",
+        "price_ore_kwh": 167.5985
+      },
+      {
+        "time_utc": "2026-12-09T17:00:00Z",
+        "price_ore_kwh": 157.9578
+      },
+      {
+        "time_utc": "2026-12-09T17:15:00Z",
+        "price_ore_kwh": 156.6873
+      },
+      {
+        "time_utc": "2026-12-09T17:30:00Z",
+        "price_ore_kwh": 161.2461
+      },
+      {
+        "time_utc": "2026-12-09T17:45:00Z",
+        "price_ore_kwh": 161.3956
+      },
+      {
+        "time_utc": "2026-12-09T18:00:00Z",
+        "price_ore_kwh": 161.7842
+      },
+      {
+        "time_utc": "2026-12-09T18:15:00Z",
+        "price_ore_kwh": 154.3705
+      },
+      {
+        "time_utc": "2026-12-09T18:30:00Z",
+        "price_ore_kwh": 149.6698
+      },
+      {
+        "time_utc": "2026-12-09T18:45:00Z",
+        "price_ore_kwh": 147.5324
+      },
+      {
+        "time_utc": "2026-12-09T19:00:00Z",
+        "price_ore_kwh": 151.2093
+      },
+      {
+        "time_utc": "2026-12-09T19:15:00Z",
+        "price_ore_kwh": 145.821
+      },
+      {
+        "time_utc": "2026-12-09T19:30:00Z",
+        "price_ore_kwh": 145.4398
+      },
+      {
+        "time_utc": "2026-12-09T19:45:00Z",
+        "price_ore_kwh": 142.5701
+      },
+      {
+        "time_utc": "2026-12-09T20:00:00Z",
+        "price_ore_kwh": 140.2533
+      },
+      {
+        "time_utc": "2026-12-09T20:15:00Z",
+        "price_ore_kwh": 140.9035
+      },
+      {
+        "time_utc": "2026-12-09T20:30:00Z",
+        "price_ore_kwh": 138.6092
+      },
+      {
+        "time_utc": "2026-12-09T20:45:00Z",
+        "price_ore_kwh": 127.4663
+      },
+      {
+        "time_utc": "2026-12-09T21:00:00Z",
+        "price_ore_kwh": 139.6928
+      },
+      {
+        "time_utc": "2026-12-09T21:15:00Z",
+        "price_ore_kwh": 133.0564
+      },
+      {
+        "time_utc": "2026-12-09T21:30:00Z",
+        "price_ore_kwh": 132.5109
+      },
+      {
+        "time_utc": "2026-12-09T21:45:00Z",
+        "price_ore_kwh": 129.0806
+      },
+      {
+        "time_utc": "2026-12-09T22:00:00Z",
+        "price_ore_kwh": 128.0418
+      },
+      {
+        "time_utc": "2026-12-09T22:15:00Z",
+        "price_ore_kwh": 122.5264
+      },
+      {
+        "time_utc": "2026-12-09T22:30:00Z",
+        "price_ore_kwh": 122.0855
+      },
+      {
+        "time_utc": "2026-12-09T22:45:00Z",
+        "price_ore_kwh": 118.9989
       }
     ],
     "DK2": [
       {
         "time_utc": "2026-12-06T23:00:00Z",
-        "price_ore_kwh": 192.2081
+        "price_ore_kwh": 192.2159
       },
       {
         "time_utc": "2026-12-06T23:15:00Z",
-        "price_ore_kwh": 190.1082
+        "price_ore_kwh": 190.1158
       },
       {
         "time_utc": "2026-12-06T23:30:00Z",
-        "price_ore_kwh": 185.2058
+        "price_ore_kwh": 185.2133
       },
       {
         "time_utc": "2026-12-06T23:45:00Z",
-        "price_ore_kwh": 183.8233
+        "price_ore_kwh": 183.8307
       },
       {
         "time_utc": "2026-12-07T00:00:00Z",
-        "price_ore_kwh": 187.2161
-      },
-      {
-        "time_utc": "2026-12-07T00:15:00Z",
-        "price_ore_kwh": 181.3049
-      },
-      {
-        "time_utc": "2026-12-07T00:30:00Z",
-        "price_ore_kwh": 182.0671
-      },
-      {
-        "time_utc": "2026-12-07T00:45:00Z",
-        "price_ore_kwh": 180.7294
-      },
-      {
-        "time_utc": "2026-12-07T01:00:00Z",
-        "price_ore_kwh": 183.3675
-      },
-      {
-        "time_utc": "2026-12-07T01:15:00Z",
-        "price_ore_kwh": 177.6057
-      },
-      {
-        "time_utc": "2026-12-07T01:30:00Z",
-        "price_ore_kwh": 179.4516
-      },
-      {
-        "time_utc": "2026-12-07T01:45:00Z",
-        "price_ore_kwh": 177.7626
-      },
-      {
-        "time_utc": "2026-12-07T02:00:00Z",
-        "price_ore_kwh": 179.0256
-      },
-      {
-        "time_utc": "2026-12-07T02:15:00Z",
-        "price_ore_kwh": 179.3544
-      },
-      {
-        "time_utc": "2026-12-07T02:30:00Z",
-        "price_ore_kwh": 177.6206
-      },
-      {
-        "time_utc": "2026-12-07T02:45:00Z",
-        "price_ore_kwh": 176.4025
-      },
-      {
-        "time_utc": "2026-12-07T03:00:00Z",
-        "price_ore_kwh": 178.3306
-      },
-      {
-        "time_utc": "2026-12-07T03:15:00Z",
-        "price_ore_kwh": 177.3068
-      },
-      {
-        "time_utc": "2026-12-07T03:30:00Z",
-        "price_ore_kwh": 173.2862
-      },
-      {
-        "time_utc": "2026-12-07T03:45:00Z",
-        "price_ore_kwh": 174.5268
-      },
-      {
-        "time_utc": "2026-12-07T04:00:00Z",
-        "price_ore_kwh": 184.1372
-      },
-      {
-        "time_utc": "2026-12-07T04:15:00Z",
-        "price_ore_kwh": 186.2147
-      },
-      {
-        "time_utc": "2026-12-07T04:30:00Z",
-        "price_ore_kwh": 191.9914
-      },
-      {
-        "time_utc": "2026-12-07T04:45:00Z",
-        "price_ore_kwh": 196.0941
-      },
-      {
-        "time_utc": "2026-12-07T05:00:00Z",
-        "price_ore_kwh": 201.6616
-      },
-      {
-        "time_utc": "2026-12-07T05:15:00Z",
-        "price_ore_kwh": 266.1619
-      },
-      {
-        "time_utc": "2026-12-07T05:30:00Z",
-        "price_ore_kwh": 330.3783
-      },
-      {
-        "time_utc": "2026-12-07T05:45:00Z",
-        "price_ore_kwh": 349.614
-      },
-      {
-        "time_utc": "2026-12-07T06:00:00Z",
-        "price_ore_kwh": 430.7121
-      },
-      {
-        "time_utc": "2026-12-07T06:15:00Z",
-        "price_ore_kwh": 439.5827
-      },
-      {
-        "time_utc": "2026-12-07T06:30:00Z",
-        "price_ore_kwh": 444.5299
-      },
-      {
-        "time_utc": "2026-12-07T06:45:00Z",
-        "price_ore_kwh": 477.277
-      },
-      {
-        "time_utc": "2026-12-07T07:00:00Z",
-        "price_ore_kwh": 500.6678
-      },
-      {
-        "time_utc": "2026-12-07T07:15:00Z",
-        "price_ore_kwh": 536.3892
-      },
-      {
-        "time_utc": "2026-12-07T07:30:00Z",
-        "price_ore_kwh": 535.6419
-      },
-      {
-        "time_utc": "2026-12-07T07:45:00Z",
-        "price_ore_kwh": 528.8937
-      },
-      {
-        "time_utc": "2026-12-07T08:00:00Z",
-        "price_ore_kwh": 488.8753
-      },
-      {
-        "time_utc": "2026-12-07T08:15:00Z",
-        "price_ore_kwh": 448.6475
-      },
-      {
-        "time_utc": "2026-12-07T08:30:00Z",
-        "price_ore_kwh": 415.7958
-      },
-      {
-        "time_utc": "2026-12-07T08:45:00Z",
-        "price_ore_kwh": 413.2923
-      },
-      {
-        "time_utc": "2026-12-07T09:00:00Z",
-        "price_ore_kwh": 451.1511
-      },
-      {
-        "time_utc": "2026-12-07T09:15:00Z",
-        "price_ore_kwh": 364.8293
-      },
-      {
-        "time_utc": "2026-12-07T09:30:00Z",
-        "price_ore_kwh": 344.0242
-      },
-      {
-        "time_utc": "2026-12-07T09:45:00Z",
-        "price_ore_kwh": 304.1627
-      },
-      {
-        "time_utc": "2026-12-07T10:00:00Z",
-        "price_ore_kwh": 317.958
-      },
-      {
-        "time_utc": "2026-12-07T10:15:00Z",
-        "price_ore_kwh": 303.0491
-      },
-      {
-        "time_utc": "2026-12-07T10:30:00Z",
-        "price_ore_kwh": 276.7065
-      },
-      {
-        "time_utc": "2026-12-07T10:45:00Z",
-        "price_ore_kwh": 264.6748
-      },
-      {
-        "time_utc": "2026-12-07T11:00:00Z",
-        "price_ore_kwh": 264.062
-      },
-      {
-        "time_utc": "2026-12-07T11:15:00Z",
-        "price_ore_kwh": 262.6869
-      },
-      {
-        "time_utc": "2026-12-07T11:30:00Z",
-        "price_ore_kwh": 261.3044
-      },
-      {
-        "time_utc": "2026-12-07T11:45:00Z",
-        "price_ore_kwh": 263.0158
-      },
-      {
-        "time_utc": "2026-12-07T12:00:00Z",
-        "price_ore_kwh": 268.9494
-      },
-      {
-        "time_utc": "2026-12-07T12:15:00Z",
-        "price_ore_kwh": 267.2082
-      },
-      {
-        "time_utc": "2026-12-07T12:30:00Z",
-        "price_ore_kwh": 258.0835
-      },
-      {
-        "time_utc": "2026-12-07T12:45:00Z",
-        "price_ore_kwh": 233.4671
-      },
-      {
-        "time_utc": "2026-12-07T13:00:00Z",
-        "price_ore_kwh": 265.1157
-      },
-      {
-        "time_utc": "2026-12-07T13:15:00Z",
-        "price_ore_kwh": 266.289
-      },
-      {
-        "time_utc": "2026-12-07T13:30:00Z",
-        "price_ore_kwh": 264.7047
-      },
-      {
-        "time_utc": "2026-12-07T13:45:00Z",
-        "price_ore_kwh": 271.1764
-      },
-      {
-        "time_utc": "2026-12-07T14:00:00Z",
-        "price_ore_kwh": 304.4242
-      },
-      {
-        "time_utc": "2026-12-07T14:15:00Z",
-        "price_ore_kwh": 283.6266
-      },
-      {
-        "time_utc": "2026-12-07T14:30:00Z",
-        "price_ore_kwh": 289.3734
-      },
-      {
-        "time_utc": "2026-12-07T14:45:00Z",
-        "price_ore_kwh": 225.3663
-      },
-      {
-        "time_utc": "2026-12-07T15:00:00Z",
-        "price_ore_kwh": 279.4939
-      },
-      {
-        "time_utc": "2026-12-07T15:15:00Z",
-        "price_ore_kwh": 268.2021
-      },
-      {
-        "time_utc": "2026-12-07T15:30:00Z",
-        "price_ore_kwh": 273.6873
-      },
-      {
-        "time_utc": "2026-12-07T15:45:00Z",
-        "price_ore_kwh": 257.2465
-      },
-      {
-        "time_utc": "2026-12-07T16:00:00Z",
-        "price_ore_kwh": 221.1664
-      },
-      {
-        "time_utc": "2026-12-07T16:15:00Z",
-        "price_ore_kwh": 228.9833
-      },
-      {
-        "time_utc": "2026-12-07T16:30:00Z",
-        "price_ore_kwh": 219.6269
-      },
-      {
-        "time_utc": "2026-12-07T16:45:00Z",
-        "price_ore_kwh": 219.2309
-      },
-      {
-        "time_utc": "2026-12-07T17:00:00Z",
-        "price_ore_kwh": 215.6587
-      },
-      {
-        "time_utc": "2026-12-07T17:15:00Z",
-        "price_ore_kwh": 213.088
-      },
-      {
-        "time_utc": "2026-12-07T17:30:00Z",
-        "price_ore_kwh": 210.2482
-      },
-      {
-        "time_utc": "2026-12-07T17:45:00Z",
-        "price_ore_kwh": 208.0287
-      },
-      {
-        "time_utc": "2026-12-07T18:00:00Z",
-        "price_ore_kwh": 190.2875
-      },
-      {
-        "time_utc": "2026-12-07T18:15:00Z",
-        "price_ore_kwh": 180.6996
-      },
-      {
-        "time_utc": "2026-12-07T18:30:00Z",
-        "price_ore_kwh": 172.1877
-      },
-      {
-        "time_utc": "2026-12-07T18:45:00Z",
-        "price_ore_kwh": 180.9462
-      },
-      {
-        "time_utc": "2026-12-07T19:00:00Z",
-        "price_ore_kwh": 160.3204
-      },
-      {
-        "time_utc": "2026-12-07T19:15:00Z",
-        "price_ore_kwh": 165.6936
-      },
-      {
-        "time_utc": "2026-12-07T19:30:00Z",
-        "price_ore_kwh": 164.8566
-      },
-      {
-        "time_utc": "2026-12-07T19:45:00Z",
-        "price_ore_kwh": 166.5903
-      },
-      {
-        "time_utc": "2026-12-07T20:00:00Z",
-        "price_ore_kwh": 151.3377
-      },
-      {
-        "time_utc": "2026-12-07T20:15:00Z",
-        "price_ore_kwh": 152.2121
-      },
-      {
-        "time_utc": "2026-12-07T20:30:00Z",
-        "price_ore_kwh": 155.3508
-      },
-      {
-        "time_utc": "2026-12-07T20:45:00Z",
-        "price_ore_kwh": 142.1533
-      },
-      {
-        "time_utc": "2026-12-07T21:00:00Z",
-        "price_ore_kwh": 152.795
-      },
-      {
-        "time_utc": "2026-12-07T21:15:00Z",
-        "price_ore_kwh": 150.5232
-      },
-      {
-        "time_utc": "2026-12-07T21:30:00Z",
-        "price_ore_kwh": 137.3855
-      },
-      {
-        "time_utc": "2026-12-07T21:45:00Z",
-        "price_ore_kwh": 120.2646
-      },
-      {
-        "time_utc": "2026-12-07T22:00:00Z",
-        "price_ore_kwh": 119.6593
-      },
-      {
-        "time_utc": "2026-12-07T22:15:00Z",
-        "price_ore_kwh": 106.7159
-      },
-      {
-        "time_utc": "2026-12-07T22:30:00Z",
-        "price_ore_kwh": 106.7009
-      },
-      {
-        "time_utc": "2026-12-07T22:45:00Z",
-        "price_ore_kwh": 97.1503
-      },
-      {
-        "time_utc": "2026-12-07T23:00:00Z",
-        "price_ore_kwh": 77.0402
-      },
-      {
-        "time_utc": "2026-12-07T23:15:00Z",
-        "price_ore_kwh": 76.7114
-      },
-      {
-        "time_utc": "2026-12-07T23:30:00Z",
-        "price_ore_kwh": 80.717
-      },
-      {
-        "time_utc": "2026-12-07T23:45:00Z",
-        "price_ore_kwh": 71.1589
-      },
-      {
-        "time_utc": "2026-12-08T00:00:00Z",
-        "price_ore_kwh": 76.958
-      },
-      {
-        "time_utc": "2026-12-08T00:15:00Z",
-        "price_ore_kwh": 71.7866
-      },
-      {
-        "time_utc": "2026-12-08T00:30:00Z",
-        "price_ore_kwh": 68.7152
-      },
-      {
-        "time_utc": "2026-12-08T00:45:00Z",
-        "price_ore_kwh": 65.412
-      },
-      {
-        "time_utc": "2026-12-08T01:00:00Z",
-        "price_ore_kwh": 48.9339
-      },
-      {
-        "time_utc": "2026-12-08T01:15:00Z",
-        "price_ore_kwh": 62.2733
-      },
-      {
-        "time_utc": "2026-12-08T01:30:00Z",
-        "price_ore_kwh": 63.9473
-      },
-      {
-        "time_utc": "2026-12-08T01:45:00Z",
-        "price_ore_kwh": 43.7625
-      },
-      {
-        "time_utc": "2026-12-08T02:00:00Z",
-        "price_ore_kwh": 78.2135
-      },
-      {
-        "time_utc": "2026-12-08T02:15:00Z",
-        "price_ore_kwh": 75.6876
-      },
-      {
-        "time_utc": "2026-12-08T02:30:00Z",
-        "price_ore_kwh": 57.3187
-      },
-      {
-        "time_utc": "2026-12-08T02:45:00Z",
-        "price_ore_kwh": 33.4645
-      },
-      {
-        "time_utc": "2026-12-08T03:00:00Z",
-        "price_ore_kwh": 28.3903
-      },
-      {
-        "time_utc": "2026-12-08T03:15:00Z",
-        "price_ore_kwh": 28.4202
-      },
-      {
-        "time_utc": "2026-12-08T03:30:00Z",
-        "price_ore_kwh": 36.3791
-      },
-      {
-        "time_utc": "2026-12-08T03:45:00Z",
-        "price_ore_kwh": 36.0428
-      },
-      {
-        "time_utc": "2026-12-08T04:00:00Z",
-        "price_ore_kwh": 27.1871
-      },
-      {
-        "time_utc": "2026-12-08T04:15:00Z",
-        "price_ore_kwh": 33.8158
-      },
-      {
-        "time_utc": "2026-12-08T04:30:00Z",
-        "price_ore_kwh": 71.6969
-      },
-      {
-        "time_utc": "2026-12-08T04:45:00Z",
-        "price_ore_kwh": 88.5637
-      },
-      {
-        "time_utc": "2026-12-08T05:00:00Z",
-        "price_ore_kwh": 63.7157
-      },
-      {
-        "time_utc": "2026-12-08T05:15:00Z",
-        "price_ore_kwh": 95.6557
-      },
-      {
-        "time_utc": "2026-12-08T05:30:00Z",
-        "price_ore_kwh": 123.6723
-      },
-      {
-        "time_utc": "2026-12-08T05:45:00Z",
-        "price_ore_kwh": 142.2654
-      },
-      {
-        "time_utc": "2026-12-08T06:00:00Z",
-        "price_ore_kwh": 142.4597
-      },
-      {
-        "time_utc": "2026-12-08T06:15:00Z",
-        "price_ore_kwh": 147.4144
-      },
-      {
-        "time_utc": "2026-12-08T06:30:00Z",
-        "price_ore_kwh": 162.1887
-      },
-      {
-        "time_utc": "2026-12-08T06:45:00Z",
-        "price_ore_kwh": 173.2265
-      },
-      {
-        "time_utc": "2026-12-08T07:00:00Z",
         "price_ore_kwh": 187.2236
       },
       {
+        "time_utc": "2026-12-07T00:15:00Z",
+        "price_ore_kwh": 181.3122
+      },
+      {
+        "time_utc": "2026-12-07T00:30:00Z",
+        "price_ore_kwh": 182.0744
+      },
+      {
+        "time_utc": "2026-12-07T00:45:00Z",
+        "price_ore_kwh": 180.7367
+      },
+      {
+        "time_utc": "2026-12-07T01:00:00Z",
+        "price_ore_kwh": 183.3748
+      },
+      {
+        "time_utc": "2026-12-07T01:15:00Z",
+        "price_ore_kwh": 177.6128
+      },
+      {
+        "time_utc": "2026-12-07T01:30:00Z",
+        "price_ore_kwh": 179.4588
+      },
+      {
+        "time_utc": "2026-12-07T01:45:00Z",
+        "price_ore_kwh": 177.7698
+      },
+      {
+        "time_utc": "2026-12-07T02:00:00Z",
+        "price_ore_kwh": 179.0328
+      },
+      {
+        "time_utc": "2026-12-07T02:15:00Z",
+        "price_ore_kwh": 179.3616
+      },
+      {
+        "time_utc": "2026-12-07T02:30:00Z",
+        "price_ore_kwh": 177.6278
+      },
+      {
+        "time_utc": "2026-12-07T02:45:00Z",
+        "price_ore_kwh": 176.4096
+      },
+      {
+        "time_utc": "2026-12-07T03:00:00Z",
+        "price_ore_kwh": 178.3377
+      },
+      {
+        "time_utc": "2026-12-07T03:15:00Z",
+        "price_ore_kwh": 177.3139
+      },
+      {
+        "time_utc": "2026-12-07T03:30:00Z",
+        "price_ore_kwh": 173.2932
+      },
+      {
+        "time_utc": "2026-12-07T03:45:00Z",
+        "price_ore_kwh": 174.5338
+      },
+      {
+        "time_utc": "2026-12-07T04:00:00Z",
+        "price_ore_kwh": 184.1446
+      },
+      {
+        "time_utc": "2026-12-07T04:15:00Z",
+        "price_ore_kwh": 186.2222
+      },
+      {
+        "time_utc": "2026-12-07T04:30:00Z",
+        "price_ore_kwh": 191.9991
+      },
+      {
+        "time_utc": "2026-12-07T04:45:00Z",
+        "price_ore_kwh": 196.102
+      },
+      {
+        "time_utc": "2026-12-07T05:00:00Z",
+        "price_ore_kwh": 201.6697
+      },
+      {
+        "time_utc": "2026-12-07T05:15:00Z",
+        "price_ore_kwh": 266.1726
+      },
+      {
+        "time_utc": "2026-12-07T05:30:00Z",
+        "price_ore_kwh": 330.3915
+      },
+      {
+        "time_utc": "2026-12-07T05:45:00Z",
+        "price_ore_kwh": 349.6281
+      },
+      {
+        "time_utc": "2026-12-07T06:00:00Z",
+        "price_ore_kwh": 430.7294
+      },
+      {
+        "time_utc": "2026-12-07T06:15:00Z",
+        "price_ore_kwh": 439.6003
+      },
+      {
+        "time_utc": "2026-12-07T06:30:00Z",
+        "price_ore_kwh": 444.5477
+      },
+      {
+        "time_utc": "2026-12-07T06:45:00Z",
+        "price_ore_kwh": 477.2961
+      },
+      {
+        "time_utc": "2026-12-07T07:00:00Z",
+        "price_ore_kwh": 500.6879
+      },
+      {
+        "time_utc": "2026-12-07T07:15:00Z",
+        "price_ore_kwh": 536.4108
+      },
+      {
+        "time_utc": "2026-12-07T07:30:00Z",
+        "price_ore_kwh": 535.6634
+      },
+      {
+        "time_utc": "2026-12-07T07:45:00Z",
+        "price_ore_kwh": 528.9149
+      },
+      {
+        "time_utc": "2026-12-07T08:00:00Z",
+        "price_ore_kwh": 488.8949
+      },
+      {
+        "time_utc": "2026-12-07T08:15:00Z",
+        "price_ore_kwh": 448.6656
+      },
+      {
+        "time_utc": "2026-12-07T08:30:00Z",
+        "price_ore_kwh": 415.8125
+      },
+      {
+        "time_utc": "2026-12-07T08:45:00Z",
+        "price_ore_kwh": 413.3089
+      },
+      {
+        "time_utc": "2026-12-07T09:00:00Z",
+        "price_ore_kwh": 451.1692
+      },
+      {
+        "time_utc": "2026-12-07T09:15:00Z",
+        "price_ore_kwh": 364.8439
+      },
+      {
+        "time_utc": "2026-12-07T09:30:00Z",
+        "price_ore_kwh": 344.038
+      },
+      {
+        "time_utc": "2026-12-07T09:45:00Z",
+        "price_ore_kwh": 304.1749
+      },
+      {
+        "time_utc": "2026-12-07T10:00:00Z",
+        "price_ore_kwh": 317.9708
+      },
+      {
+        "time_utc": "2026-12-07T10:15:00Z",
+        "price_ore_kwh": 303.0613
+      },
+      {
+        "time_utc": "2026-12-07T10:30:00Z",
+        "price_ore_kwh": 276.7176
+      },
+      {
+        "time_utc": "2026-12-07T10:45:00Z",
+        "price_ore_kwh": 264.6854
+      },
+      {
+        "time_utc": "2026-12-07T11:00:00Z",
+        "price_ore_kwh": 264.0726
+      },
+      {
+        "time_utc": "2026-12-07T11:15:00Z",
+        "price_ore_kwh": 262.6975
+      },
+      {
+        "time_utc": "2026-12-07T11:30:00Z",
+        "price_ore_kwh": 261.3149
+      },
+      {
+        "time_utc": "2026-12-07T11:45:00Z",
+        "price_ore_kwh": 263.0263
+      },
+      {
+        "time_utc": "2026-12-07T12:00:00Z",
+        "price_ore_kwh": 268.9602
+      },
+      {
+        "time_utc": "2026-12-07T12:15:00Z",
+        "price_ore_kwh": 267.2189
+      },
+      {
+        "time_utc": "2026-12-07T12:30:00Z",
+        "price_ore_kwh": 258.0939
+      },
+      {
+        "time_utc": "2026-12-07T12:45:00Z",
+        "price_ore_kwh": 233.4765
+      },
+      {
+        "time_utc": "2026-12-07T13:00:00Z",
+        "price_ore_kwh": 265.1263
+      },
+      {
+        "time_utc": "2026-12-07T13:15:00Z",
+        "price_ore_kwh": 266.2997
+      },
+      {
+        "time_utc": "2026-12-07T13:30:00Z",
+        "price_ore_kwh": 264.7153
+      },
+      {
+        "time_utc": "2026-12-07T13:45:00Z",
+        "price_ore_kwh": 271.1873
+      },
+      {
+        "time_utc": "2026-12-07T14:00:00Z",
+        "price_ore_kwh": 304.4364
+      },
+      {
+        "time_utc": "2026-12-07T14:15:00Z",
+        "price_ore_kwh": 283.6379
+      },
+      {
+        "time_utc": "2026-12-07T14:30:00Z",
+        "price_ore_kwh": 289.385
+      },
+      {
+        "time_utc": "2026-12-07T14:45:00Z",
+        "price_ore_kwh": 225.3753
+      },
+      {
+        "time_utc": "2026-12-07T15:00:00Z",
+        "price_ore_kwh": 279.5052
+      },
+      {
+        "time_utc": "2026-12-07T15:15:00Z",
+        "price_ore_kwh": 268.2129
+      },
+      {
+        "time_utc": "2026-12-07T15:30:00Z",
+        "price_ore_kwh": 273.6983
+      },
+      {
+        "time_utc": "2026-12-07T15:45:00Z",
+        "price_ore_kwh": 257.2569
+      },
+      {
+        "time_utc": "2026-12-07T16:00:00Z",
+        "price_ore_kwh": 221.1753
+      },
+      {
+        "time_utc": "2026-12-07T16:15:00Z",
+        "price_ore_kwh": 228.9925
+      },
+      {
+        "time_utc": "2026-12-07T16:30:00Z",
+        "price_ore_kwh": 219.6358
+      },
+      {
+        "time_utc": "2026-12-07T16:45:00Z",
+        "price_ore_kwh": 219.2397
+      },
+      {
+        "time_utc": "2026-12-07T17:00:00Z",
+        "price_ore_kwh": 215.6674
+      },
+      {
+        "time_utc": "2026-12-07T17:15:00Z",
+        "price_ore_kwh": 213.0965
+      },
+      {
+        "time_utc": "2026-12-07T17:30:00Z",
+        "price_ore_kwh": 210.2566
+      },
+      {
+        "time_utc": "2026-12-07T17:45:00Z",
+        "price_ore_kwh": 208.037
+      },
+      {
+        "time_utc": "2026-12-07T18:00:00Z",
+        "price_ore_kwh": 190.2952
+      },
+      {
+        "time_utc": "2026-12-07T18:15:00Z",
+        "price_ore_kwh": 180.7068
+      },
+      {
+        "time_utc": "2026-12-07T18:30:00Z",
+        "price_ore_kwh": 172.1946
+      },
+      {
+        "time_utc": "2026-12-07T18:45:00Z",
+        "price_ore_kwh": 180.9534
+      },
+      {
+        "time_utc": "2026-12-07T19:00:00Z",
+        "price_ore_kwh": 160.3268
+      },
+      {
+        "time_utc": "2026-12-07T19:15:00Z",
+        "price_ore_kwh": 165.7002
+      },
+      {
+        "time_utc": "2026-12-07T19:30:00Z",
+        "price_ore_kwh": 164.8632
+      },
+      {
+        "time_utc": "2026-12-07T19:45:00Z",
+        "price_ore_kwh": 166.597
+      },
+      {
+        "time_utc": "2026-12-07T20:00:00Z",
+        "price_ore_kwh": 151.3438
+      },
+      {
+        "time_utc": "2026-12-07T20:15:00Z",
+        "price_ore_kwh": 152.2182
+      },
+      {
+        "time_utc": "2026-12-07T20:30:00Z",
+        "price_ore_kwh": 155.357
+      },
+      {
+        "time_utc": "2026-12-07T20:45:00Z",
+        "price_ore_kwh": 142.159
+      },
+      {
+        "time_utc": "2026-12-07T21:00:00Z",
+        "price_ore_kwh": 152.8011
+      },
+      {
+        "time_utc": "2026-12-07T21:15:00Z",
+        "price_ore_kwh": 150.5292
+      },
+      {
+        "time_utc": "2026-12-07T21:30:00Z",
+        "price_ore_kwh": 137.391
+      },
+      {
+        "time_utc": "2026-12-07T21:45:00Z",
+        "price_ore_kwh": 120.2694
+      },
+      {
+        "time_utc": "2026-12-07T22:00:00Z",
+        "price_ore_kwh": 119.6641
+      },
+      {
+        "time_utc": "2026-12-07T22:15:00Z",
+        "price_ore_kwh": 106.7202
+      },
+      {
+        "time_utc": "2026-12-07T22:30:00Z",
+        "price_ore_kwh": 106.7052
+      },
+      {
+        "time_utc": "2026-12-07T22:45:00Z",
+        "price_ore_kwh": 97.1542
+      },
+      {
+        "time_utc": "2026-12-07T23:00:00Z",
+        "price_ore_kwh": 77.0433
+      },
+      {
+        "time_utc": "2026-12-07T23:15:00Z",
+        "price_ore_kwh": 76.7145
+      },
+      {
+        "time_utc": "2026-12-07T23:30:00Z",
+        "price_ore_kwh": 80.7202
+      },
+      {
+        "time_utc": "2026-12-07T23:45:00Z",
+        "price_ore_kwh": 71.1617
+      },
+      {
+        "time_utc": "2026-12-08T00:00:00Z",
+        "price_ore_kwh": 76.9611
+      },
+      {
+        "time_utc": "2026-12-08T00:15:00Z",
+        "price_ore_kwh": 71.7895
+      },
+      {
+        "time_utc": "2026-12-08T00:30:00Z",
+        "price_ore_kwh": 68.7179
+      },
+      {
+        "time_utc": "2026-12-08T00:45:00Z",
+        "price_ore_kwh": 65.4147
+      },
+      {
+        "time_utc": "2026-12-08T01:00:00Z",
+        "price_ore_kwh": 48.9358
+      },
+      {
+        "time_utc": "2026-12-08T01:15:00Z",
+        "price_ore_kwh": 62.2758
+      },
+      {
+        "time_utc": "2026-12-08T01:30:00Z",
+        "price_ore_kwh": 63.9499
+      },
+      {
+        "time_utc": "2026-12-08T01:45:00Z",
+        "price_ore_kwh": 43.7642
+      },
+      {
+        "time_utc": "2026-12-08T02:00:00Z",
+        "price_ore_kwh": 78.2166
+      },
+      {
+        "time_utc": "2026-12-08T02:15:00Z",
+        "price_ore_kwh": 75.6906
+      },
+      {
+        "time_utc": "2026-12-08T02:30:00Z",
+        "price_ore_kwh": 57.321
+      },
+      {
+        "time_utc": "2026-12-08T02:45:00Z",
+        "price_ore_kwh": 33.4659
+      },
+      {
+        "time_utc": "2026-12-08T03:00:00Z",
+        "price_ore_kwh": 28.3914
+      },
+      {
+        "time_utc": "2026-12-08T03:15:00Z",
+        "price_ore_kwh": 28.4213
+      },
+      {
+        "time_utc": "2026-12-08T03:30:00Z",
+        "price_ore_kwh": 36.3805
+      },
+      {
+        "time_utc": "2026-12-08T03:45:00Z",
+        "price_ore_kwh": 36.0442
+      },
+      {
+        "time_utc": "2026-12-08T04:00:00Z",
+        "price_ore_kwh": 27.1882
+      },
+      {
+        "time_utc": "2026-12-08T04:15:00Z",
+        "price_ore_kwh": 33.8171
+      },
+      {
+        "time_utc": "2026-12-08T04:30:00Z",
+        "price_ore_kwh": 71.6998
+      },
+      {
+        "time_utc": "2026-12-08T04:45:00Z",
+        "price_ore_kwh": 88.5673
+      },
+      {
+        "time_utc": "2026-12-08T05:00:00Z",
+        "price_ore_kwh": 63.7182
+      },
+      {
+        "time_utc": "2026-12-08T05:15:00Z",
+        "price_ore_kwh": 95.6595
+      },
+      {
+        "time_utc": "2026-12-08T05:30:00Z",
+        "price_ore_kwh": 123.6773
+      },
+      {
+        "time_utc": "2026-12-08T05:45:00Z",
+        "price_ore_kwh": 142.2711
+      },
+      {
+        "time_utc": "2026-12-08T06:00:00Z",
+        "price_ore_kwh": 142.4654
+      },
+      {
+        "time_utc": "2026-12-08T06:15:00Z",
+        "price_ore_kwh": 147.4203
+      },
+      {
+        "time_utc": "2026-12-08T06:30:00Z",
+        "price_ore_kwh": 162.1952
+      },
+      {
+        "time_utc": "2026-12-08T06:45:00Z",
+        "price_ore_kwh": 173.2334
+      },
+      {
+        "time_utc": "2026-12-08T07:00:00Z",
+        "price_ore_kwh": 187.2311
+      },
+      {
         "time_utc": "2026-12-08T07:15:00Z",
-        "price_ore_kwh": 192.7013
+        "price_ore_kwh": 192.7091
       },
       {
         "time_utc": "2026-12-08T07:30:00Z",
-        "price_ore_kwh": 198.6499
+        "price_ore_kwh": 198.6579
       },
       {
         "time_utc": "2026-12-08T07:45:00Z",
-        "price_ore_kwh": 216.2491
+        "price_ore_kwh": 216.2578
       },
       {
         "time_utc": "2026-12-08T08:00:00Z",
-        "price_ore_kwh": 216.705
+        "price_ore_kwh": 216.7137
       },
       {
         "time_utc": "2026-12-08T08:15:00Z",
-        "price_ore_kwh": 227.3242
+        "price_ore_kwh": 227.3334
       },
       {
         "time_utc": "2026-12-08T08:30:00Z",
-        "price_ore_kwh": 222.1753
+        "price_ore_kwh": 222.1842
       },
       {
         "time_utc": "2026-12-08T08:45:00Z",
-        "price_ore_kwh": 224.9403
+        "price_ore_kwh": 224.9493
       },
       {
         "time_utc": "2026-12-08T09:00:00Z",
-        "price_ore_kwh": 229.4167
+        "price_ore_kwh": 229.4259
       },
       {
         "time_utc": "2026-12-08T09:15:00Z",
-        "price_ore_kwh": 231.5615
+        "price_ore_kwh": 231.5708
       },
       {
         "time_utc": "2026-12-08T09:30:00Z",
-        "price_ore_kwh": 226.2107
+        "price_ore_kwh": 226.2198
       },
       {
         "time_utc": "2026-12-08T09:45:00Z",
-        "price_ore_kwh": 228.2135
+        "price_ore_kwh": 228.2227
       },
       {
         "time_utc": "2026-12-08T10:00:00Z",
-        "price_ore_kwh": 226.9356
+        "price_ore_kwh": 226.9447
       },
       {
         "time_utc": "2026-12-08T10:15:00Z",
-        "price_ore_kwh": 226.6292
+        "price_ore_kwh": 226.6383
       },
       {
         "time_utc": "2026-12-08T10:30:00Z",
-        "price_ore_kwh": 224.2079
+        "price_ore_kwh": 224.2169
       },
       {
         "time_utc": "2026-12-08T10:45:00Z",
-        "price_ore_kwh": 224.2079
+        "price_ore_kwh": 224.2169
       },
       {
         "time_utc": "2026-12-08T11:00:00Z",
-        "price_ore_kwh": 224.9478
+        "price_ore_kwh": 224.9568
       },
       {
         "time_utc": "2026-12-08T11:15:00Z",
-        "price_ore_kwh": 221.8539
+        "price_ore_kwh": 221.8628
       },
       {
         "time_utc": "2026-12-08T11:30:00Z",
-        "price_ore_kwh": 224.1332
+        "price_ore_kwh": 224.1422
       },
       {
         "time_utc": "2026-12-08T11:45:00Z",
-        "price_ore_kwh": 221.8838
+        "price_ore_kwh": 221.8927
       },
       {
         "time_utc": "2026-12-08T12:00:00Z",
-        "price_ore_kwh": 224.2079
+        "price_ore_kwh": 224.2169
       },
       {
         "time_utc": "2026-12-08T12:15:00Z",
-        "price_ore_kwh": 223.3859
+        "price_ore_kwh": 223.3949
       },
       {
         "time_utc": "2026-12-08T12:30:00Z",
-        "price_ore_kwh": 224.1631
+        "price_ore_kwh": 224.1721
       },
       {
         "time_utc": "2026-12-08T12:45:00Z",
-        "price_ore_kwh": 223.4083
+        "price_ore_kwh": 223.4173
       },
       {
         "time_utc": "2026-12-08T13:00:00Z",
-        "price_ore_kwh": 216.7348
+        "price_ore_kwh": 216.7435
       },
       {
         "time_utc": "2026-12-08T13:15:00Z",
-        "price_ore_kwh": 223.9763
+        "price_ore_kwh": 223.9853
       },
       {
         "time_utc": "2026-12-08T13:30:00Z",
-        "price_ore_kwh": 240.4096
+        "price_ore_kwh": 240.4193
       },
       {
         "time_utc": "2026-12-08T13:45:00Z",
-        "price_ore_kwh": 251.4997
+        "price_ore_kwh": 251.5098
       },
       {
         "time_utc": "2026-12-08T14:00:00Z",
-        "price_ore_kwh": 227.2047
+        "price_ore_kwh": 227.2138
       },
       {
         "time_utc": "2026-12-08T14:15:00Z",
-        "price_ore_kwh": 243.0999
+        "price_ore_kwh": 243.1097
       },
       {
         "time_utc": "2026-12-08T14:30:00Z",
-        "price_ore_kwh": 254.4292
+        "price_ore_kwh": 254.4394
       },
       {
         "time_utc": "2026-12-08T14:45:00Z",
-        "price_ore_kwh": 260.7888
+        "price_ore_kwh": 260.7992
       },
       {
         "time_utc": "2026-12-08T15:00:00Z",
-        "price_ore_kwh": 239.894
+        "price_ore_kwh": 239.9036
       },
       {
         "time_utc": "2026-12-08T15:15:00Z",
-        "price_ore_kwh": 244.6469
+        "price_ore_kwh": 244.6567
       },
       {
         "time_utc": "2026-12-08T15:30:00Z",
-        "price_ore_kwh": 261.7752
+        "price_ore_kwh": 261.7857
       },
       {
         "time_utc": "2026-12-08T15:45:00Z",
-        "price_ore_kwh": 268.3366
+        "price_ore_kwh": 268.3474
       },
       {
         "time_utc": "2026-12-08T16:00:00Z",
-        "price_ore_kwh": 255.9238
+        "price_ore_kwh": 255.934
       },
       {
         "time_utc": "2026-12-08T16:15:00Z",
-        "price_ore_kwh": 256.6038
+        "price_ore_kwh": 256.6141
       },
       {
         "time_utc": "2026-12-08T16:30:00Z",
-        "price_ore_kwh": 258.1807
+        "price_ore_kwh": 258.191
       },
       {
         "time_utc": "2026-12-08T16:45:00Z",
-        "price_ore_kwh": 262.4553
+        "price_ore_kwh": 262.4658
       },
       {
         "time_utc": "2026-12-08T17:00:00Z",
-        "price_ore_kwh": 261.282
+        "price_ore_kwh": 261.2925
       },
       {
         "time_utc": "2026-12-08T17:15:00Z",
-        "price_ore_kwh": 265.3324
+        "price_ore_kwh": 265.3431
       },
       {
         "time_utc": "2026-12-08T17:30:00Z",
-        "price_ore_kwh": 264.8467
+        "price_ore_kwh": 264.8573
       },
       {
         "time_utc": "2026-12-08T17:45:00Z",
-        "price_ore_kwh": 265.0858
+        "price_ore_kwh": 265.0964
       },
       {
         "time_utc": "2026-12-08T18:00:00Z",
-        "price_ore_kwh": 256.4843
+        "price_ore_kwh": 256.4946
       },
       {
         "time_utc": "2026-12-08T18:15:00Z",
-        "price_ore_kwh": 252.2395
+        "price_ore_kwh": 252.2497
       },
       {
         "time_utc": "2026-12-08T18:30:00Z",
-        "price_ore_kwh": 250.5207
+        "price_ore_kwh": 250.5308
       },
       {
         "time_utc": "2026-12-08T18:45:00Z",
-        "price_ore_kwh": 241.8669
+        "price_ore_kwh": 241.8766
       },
       {
         "time_utc": "2026-12-08T19:00:00Z",
-        "price_ore_kwh": 243.3092
+        "price_ore_kwh": 243.3189
       },
       {
         "time_utc": "2026-12-08T19:15:00Z",
-        "price_ore_kwh": 234.1098
+        "price_ore_kwh": 234.1192
       },
       {
         "time_utc": "2026-12-08T19:30:00Z",
-        "price_ore_kwh": 223.9314
+        "price_ore_kwh": 223.9404
       },
       {
         "time_utc": "2026-12-08T19:45:00Z",
-        "price_ore_kwh": 208.2006
+        "price_ore_kwh": 208.2089
       },
       {
         "time_utc": "2026-12-08T20:00:00Z",
-        "price_ore_kwh": 217.2804
+        "price_ore_kwh": 217.2891
       },
       {
         "time_utc": "2026-12-08T20:15:00Z",
-        "price_ore_kwh": 198.2763
+        "price_ore_kwh": 198.2843
       },
       {
         "time_utc": "2026-12-08T20:30:00Z",
-        "price_ore_kwh": 179.7878
+        "price_ore_kwh": 179.7951
       },
       {
         "time_utc": "2026-12-08T20:45:00Z",
-        "price_ore_kwh": 165.0434
+        "price_ore_kwh": 165.05
       },
       {
         "time_utc": "2026-12-08T21:00:00Z",
-        "price_ore_kwh": 181.3647
+        "price_ore_kwh": 181.3719
       },
       {
         "time_utc": "2026-12-08T21:15:00Z",
-        "price_ore_kwh": 165.5292
+        "price_ore_kwh": 165.5358
       },
       {
         "time_utc": "2026-12-08T21:30:00Z",
-        "price_ore_kwh": 161.9645
+        "price_ore_kwh": 161.971
       },
       {
         "time_utc": "2026-12-08T21:45:00Z",
-        "price_ore_kwh": 160.582
+        "price_ore_kwh": 160.5884
       },
       {
         "time_utc": "2026-12-08T22:00:00Z",
-        "price_ore_kwh": 166.3363
+        "price_ore_kwh": 166.3429
       },
       {
         "time_utc": "2026-12-08T22:15:00Z",
-        "price_ore_kwh": 159.73
+        "price_ore_kwh": 159.7365
       },
       {
         "time_utc": "2026-12-08T22:30:00Z",
-        "price_ore_kwh": 144.3205
+        "price_ore_kwh": 144.3263
       },
       {
         "time_utc": "2026-12-08T22:45:00Z",
-        "price_ore_kwh": 139.052
+        "price_ore_kwh": 139.0576
+      },
+      {
+        "time_utc": "2026-12-08T23:00:00Z",
+        "price_ore_kwh": 157.2403
+      },
+      {
+        "time_utc": "2026-12-08T23:15:00Z",
+        "price_ore_kwh": 150.4545
+      },
+      {
+        "time_utc": "2026-12-08T23:30:00Z",
+        "price_ore_kwh": 146.0003
+      },
+      {
+        "time_utc": "2026-12-08T23:45:00Z",
+        "price_ore_kwh": 137.6899
+      },
+      {
+        "time_utc": "2026-12-09T00:00:00Z",
+        "price_ore_kwh": 145.9406
+      },
+      {
+        "time_utc": "2026-12-09T00:15:00Z",
+        "price_ore_kwh": 136.823
+      },
+      {
+        "time_utc": "2026-12-09T00:30:00Z",
+        "price_ore_kwh": 135.3881
+      },
+      {
+        "time_utc": "2026-12-09T00:45:00Z",
+        "price_ore_kwh": 133.6393
+      },
+      {
+        "time_utc": "2026-12-09T01:00:00Z",
+        "price_ore_kwh": 131.913
+      },
+      {
+        "time_utc": "2026-12-09T01:15:00Z",
+        "price_ore_kwh": 129.2375
+      },
+      {
+        "time_utc": "2026-12-09T01:30:00Z",
+        "price_ore_kwh": 127.7802
+      },
+      {
+        "time_utc": "2026-12-09T01:45:00Z",
+        "price_ore_kwh": 124.2752
+      },
+      {
+        "time_utc": "2026-12-09T02:00:00Z",
+        "price_ore_kwh": 120.8524
+      },
+      {
+        "time_utc": "2026-12-09T02:15:00Z",
+        "price_ore_kwh": 119.0139
+      },
+      {
+        "time_utc": "2026-12-09T02:30:00Z",
+        "price_ore_kwh": 120.6805
+      },
+      {
+        "time_utc": "2026-12-09T02:45:00Z",
+        "price_ore_kwh": 117.6836
+      },
+      {
+        "time_utc": "2026-12-09T03:00:00Z",
+        "price_ore_kwh": 120.2395
+      },
+      {
+        "time_utc": "2026-12-09T03:15:00Z",
+        "price_ore_kwh": 117.8256
+      },
+      {
+        "time_utc": "2026-12-09T03:30:00Z",
+        "price_ore_kwh": 116.8466
+      },
+      {
+        "time_utc": "2026-12-09T03:45:00Z",
+        "price_ore_kwh": 117.848
+      },
+      {
+        "time_utc": "2026-12-09T04:00:00Z",
+        "price_ore_kwh": 118.5804
+      },
+      {
+        "time_utc": "2026-12-09T04:15:00Z",
+        "price_ore_kwh": 120.7926
+      },
+      {
+        "time_utc": "2026-12-09T04:30:00Z",
+        "price_ore_kwh": 122.9823
+      },
+      {
+        "time_utc": "2026-12-09T04:45:00Z",
+        "price_ore_kwh": 124.6115
+      },
+      {
+        "time_utc": "2026-12-09T05:00:00Z",
+        "price_ore_kwh": 122.3246
+      },
+      {
+        "time_utc": "2026-12-09T05:15:00Z",
+        "price_ore_kwh": 132.1222
+      },
+      {
+        "time_utc": "2026-12-09T05:30:00Z",
+        "price_ore_kwh": 151.7848
+      },
+      {
+        "time_utc": "2026-12-09T05:45:00Z",
+        "price_ore_kwh": 167.9422
+      },
+      {
+        "time_utc": "2026-12-09T06:00:00Z",
+        "price_ore_kwh": 162.24
+      },
+      {
+        "time_utc": "2026-12-09T06:15:00Z",
+        "price_ore_kwh": 176.2302
+      },
+      {
+        "time_utc": "2026-12-09T06:30:00Z",
+        "price_ore_kwh": 182.3435
+      },
+      {
+        "time_utc": "2026-12-09T06:45:00Z",
+        "price_ore_kwh": 184.2567
+      },
+      {
+        "time_utc": "2026-12-09T07:00:00Z",
+        "price_ore_kwh": 178.8758
+      },
+      {
+        "time_utc": "2026-12-09T07:15:00Z",
+        "price_ore_kwh": 181.8428
+      },
+      {
+        "time_utc": "2026-12-09T07:30:00Z",
+        "price_ore_kwh": 177.9491
+      },
+      {
+        "time_utc": "2026-12-09T07:45:00Z",
+        "price_ore_kwh": 179.4886
+      },
+      {
+        "time_utc": "2026-12-09T08:00:00Z",
+        "price_ore_kwh": 178.7189
+      },
+      {
+        "time_utc": "2026-12-09T08:15:00Z",
+        "price_ore_kwh": 182.0072
+      },
+      {
+        "time_utc": "2026-12-09T08:30:00Z",
+        "price_ore_kwh": 184.0474
+      },
+      {
+        "time_utc": "2026-12-09T08:45:00Z",
+        "price_ore_kwh": 186.551
+      },
+      {
+        "time_utc": "2026-12-09T09:00:00Z",
+        "price_ore_kwh": 187.3955
+      },
+      {
+        "time_utc": "2026-12-09T09:15:00Z",
+        "price_ore_kwh": 185.6766
+      },
+      {
+        "time_utc": "2026-12-09T09:30:00Z",
+        "price_ore_kwh": 182.7695
+      },
+      {
+        "time_utc": "2026-12-09T09:45:00Z",
+        "price_ore_kwh": 182.478
+      },
+      {
+        "time_utc": "2026-12-09T10:00:00Z",
+        "price_ore_kwh": 178.8459
+      },
+      {
+        "time_utc": "2026-12-09T10:15:00Z",
+        "price_ore_kwh": 182.747
+      },
+      {
+        "time_utc": "2026-12-09T10:30:00Z",
+        "price_ore_kwh": 179.6306
+      },
+      {
+        "time_utc": "2026-12-09T10:45:00Z",
+        "price_ore_kwh": 179.3467
+      },
+      {
+        "time_utc": "2026-12-09T11:00:00Z",
+        "price_ore_kwh": 180.3556
+      },
+      {
+        "time_utc": "2026-12-09T11:15:00Z",
+        "price_ore_kwh": 181.4616
+      },
+      {
+        "time_utc": "2026-12-09T11:30:00Z",
+        "price_ore_kwh": 182.2389
+      },
+      {
+        "time_utc": "2026-12-09T11:45:00Z",
+        "price_ore_kwh": 181.1851
+      },
+      {
+        "time_utc": "2026-12-09T12:00:00Z",
+        "price_ore_kwh": 180.9086
+      },
+      {
+        "time_utc": "2026-12-09T12:15:00Z",
+        "price_ore_kwh": 179.242
+      },
+      {
+        "time_utc": "2026-12-09T12:30:00Z",
+        "price_ore_kwh": 178.816
+      },
+      {
+        "time_utc": "2026-12-09T12:45:00Z",
+        "price_ore_kwh": 177.3288
+      },
+      {
+        "time_utc": "2026-12-09T13:00:00Z",
+        "price_ore_kwh": 173.7267
+      },
+      {
+        "time_utc": "2026-12-09T13:15:00Z",
+        "price_ore_kwh": 176.5815
+      },
+      {
+        "time_utc": "2026-12-09T13:30:00Z",
+        "price_ore_kwh": 177.5157
+      },
+      {
+        "time_utc": "2026-12-09T13:45:00Z",
+        "price_ore_kwh": 177.1644
+      },
+      {
+        "time_utc": "2026-12-09T14:00:00Z",
+        "price_ore_kwh": 174.1601
+      },
+      {
+        "time_utc": "2026-12-09T14:15:00Z",
+        "price_ore_kwh": 175.0345
+      },
+      {
+        "time_utc": "2026-12-09T14:30:00Z",
+        "price_ore_kwh": 176.8804
+      },
+      {
+        "time_utc": "2026-12-09T14:45:00Z",
+        "price_ore_kwh": 178.4723
+      },
+      {
+        "time_utc": "2026-12-09T15:00:00Z",
+        "price_ore_kwh": 174.0704
+      },
+      {
+        "time_utc": "2026-12-09T15:15:00Z",
+        "price_ore_kwh": 178.7936
+      },
+      {
+        "time_utc": "2026-12-09T15:30:00Z",
+        "price_ore_kwh": 185.0937
+      },
+      {
+        "time_utc": "2026-12-09T15:45:00Z",
+        "price_ore_kwh": 187.2535
+      },
+      {
+        "time_utc": "2026-12-09T16:00:00Z",
+        "price_ore_kwh": 184.0026
+      },
+      {
+        "time_utc": "2026-12-09T16:15:00Z",
+        "price_ore_kwh": 187.7916
+      },
+      {
+        "time_utc": "2026-12-09T16:30:00Z",
+        "price_ore_kwh": 187.3581
+      },
+      {
+        "time_utc": "2026-12-09T16:45:00Z",
+        "price_ore_kwh": 185.3478
+      },
+      {
+        "time_utc": "2026-12-09T17:00:00Z",
+        "price_ore_kwh": 187.1638
+      },
+      {
+        "time_utc": "2026-12-09T17:15:00Z",
+        "price_ore_kwh": 185.4076
+      },
+      {
+        "time_utc": "2026-12-09T17:30:00Z",
+        "price_ore_kwh": 179.2346
+      },
+      {
+        "time_utc": "2026-12-09T17:45:00Z",
+        "price_ore_kwh": 175.2662
+      },
+      {
+        "time_utc": "2026-12-09T18:00:00Z",
+        "price_ore_kwh": 185.1385
+      },
+      {
+        "time_utc": "2026-12-09T18:15:00Z",
+        "price_ore_kwh": 178.5321
+      },
+      {
+        "time_utc": "2026-12-09T18:30:00Z",
+        "price_ore_kwh": 173.3007
+      },
+      {
+        "time_utc": "2026-12-09T18:45:00Z",
+        "price_ore_kwh": 167.6583
+      },
+      {
+        "time_utc": "2026-12-09T19:00:00Z",
+        "price_ore_kwh": 173.1213
+      },
+      {
+        "time_utc": "2026-12-09T19:15:00Z",
+        "price_ore_kwh": 168.57
+      },
+      {
+        "time_utc": "2026-12-09T19:30:00Z",
+        "price_ore_kwh": 164.7212
+      },
+      {
+        "time_utc": "2026-12-09T19:45:00Z",
+        "price_ore_kwh": 163.5404
+      },
+      {
+        "time_utc": "2026-12-09T20:00:00Z",
+        "price_ore_kwh": 163.5554
+      },
+      {
+        "time_utc": "2026-12-09T20:15:00Z",
+        "price_ore_kwh": 160.2745
+      },
+      {
+        "time_utc": "2026-12-09T20:30:00Z",
+        "price_ore_kwh": 153.399
+      },
+      {
+        "time_utc": "2026-12-09T20:45:00Z",
+        "price_ore_kwh": 142.4579
+      },
+      {
+        "time_utc": "2026-12-09T21:00:00Z",
+        "price_ore_kwh": 155.8129
+      },
+      {
+        "time_utc": "2026-12-09T21:15:00Z",
+        "price_ore_kwh": 146.105
+      },
+      {
+        "time_utc": "2026-12-09T21:30:00Z",
+        "price_ore_kwh": 143.6686
+      },
+      {
+        "time_utc": "2026-12-09T21:45:00Z",
+        "price_ore_kwh": 132.2418
+      },
+      {
+        "time_utc": "2026-12-09T22:00:00Z",
+        "price_ore_kwh": 135.3283
+      },
+      {
+        "time_utc": "2026-12-09T22:15:00Z",
+        "price_ore_kwh": 125.2915
+      },
+      {
+        "time_utc": "2026-12-09T22:30:00Z",
+        "price_ore_kwh": 124.5666
+      },
+      {
+        "time_utc": "2026-12-09T22:45:00Z",
+        "price_ore_kwh": 121.1887
       }
     ],
     "SE4": [
       {
         "time_utc": "2026-12-06T23:00:00Z",
-        "price_ore_kwh": 193.2992
+        "price_ore_kwh": 193.307
       },
       {
         "time_utc": "2026-12-06T23:15:00Z",
-        "price_ore_kwh": 191.1619
+        "price_ore_kwh": 191.1696
       },
       {
         "time_utc": "2026-12-06T23:30:00Z",
-        "price_ore_kwh": 186.1176
+        "price_ore_kwh": 186.125
       },
       {
         "time_utc": "2026-12-06T23:45:00Z",
-        "price_ore_kwh": 184.7051
+        "price_ore_kwh": 184.7126
       },
       {
         "time_utc": "2026-12-07T00:00:00Z",
-        "price_ore_kwh": 188.1502
+        "price_ore_kwh": 188.1578
       },
       {
         "time_utc": "2026-12-07T00:15:00Z",
-        "price_ore_kwh": 182.097
+        "price_ore_kwh": 182.1043
       },
       {
         "time_utc": "2026-12-07T00:30:00Z",
-        "price_ore_kwh": 182.8817
+        "price_ore_kwh": 182.889
       },
       {
         "time_utc": "2026-12-07T00:45:00Z",
-        "price_ore_kwh": 181.5067
+        "price_ore_kwh": 181.5139
       },
       {
         "time_utc": "2026-12-07T01:00:00Z",
-        "price_ore_kwh": 184.2269
+        "price_ore_kwh": 184.2343
       },
       {
         "time_utc": "2026-12-07T01:15:00Z",
-        "price_ore_kwh": 178.4651
+        "price_ore_kwh": 178.4723
       },
       {
         "time_utc": "2026-12-07T01:30:00Z",
-        "price_ore_kwh": 180.3259
+        "price_ore_kwh": 180.3331
       },
       {
         "time_utc": "2026-12-07T01:45:00Z",
-        "price_ore_kwh": 178.6743
+        "price_ore_kwh": 178.6815
       },
       {
         "time_utc": "2026-12-07T02:00:00Z",
-        "price_ore_kwh": 179.8401
+        "price_ore_kwh": 179.8474
       },
       {
         "time_utc": "2026-12-07T02:15:00Z",
-        "price_ore_kwh": 180.1839
+        "price_ore_kwh": 180.1911
       },
       {
         "time_utc": "2026-12-07T02:30:00Z",
-        "price_ore_kwh": 178.4651
+        "price_ore_kwh": 178.4723
       },
       {
         "time_utc": "2026-12-07T02:45:00Z",
-        "price_ore_kwh": 177.2619
+        "price_ore_kwh": 177.269
       },
       {
         "time_utc": "2026-12-07T03:00:00Z",
-        "price_ore_kwh": 179.1676
+        "price_ore_kwh": 179.1748
       },
       {
         "time_utc": "2026-12-07T03:15:00Z",
-        "price_ore_kwh": 178.1662
+        "price_ore_kwh": 178.1733
       },
       {
         "time_utc": "2026-12-07T03:30:00Z",
-        "price_ore_kwh": 174.1382
+        "price_ore_kwh": 174.1452
       },
       {
         "time_utc": "2026-12-07T03:45:00Z",
-        "price_ore_kwh": 175.3787
+        "price_ore_kwh": 175.3857
       },
       {
         "time_utc": "2026-12-07T04:00:00Z",
-        "price_ore_kwh": 180.438
+        "price_ore_kwh": 180.4452
       },
       {
         "time_utc": "2026-12-07T04:15:00Z",
-        "price_ore_kwh": 183.3002
+        "price_ore_kwh": 183.3076
       },
       {
         "time_utc": "2026-12-07T04:30:00Z",
-        "price_ore_kwh": 185.4076
+        "price_ore_kwh": 185.4151
       },
       {
         "time_utc": "2026-12-07T04:45:00Z",
-        "price_ore_kwh": 190.0185
+        "price_ore_kwh": 190.0261
       },
       {
         "time_utc": "2026-12-07T05:00:00Z",
-        "price_ore_kwh": 184.8845
+        "price_ore_kwh": 184.8919
       },
       {
         "time_utc": "2026-12-07T05:15:00Z",
-        "price_ore_kwh": 189.3534
+        "price_ore_kwh": 189.361
       },
       {
         "time_utc": "2026-12-07T05:30:00Z",
-        "price_ore_kwh": 193.2693
+        "price_ore_kwh": 193.2771
       },
       {
         "time_utc": "2026-12-07T05:45:00Z",
-        "price_ore_kwh": 198.2315
+        "price_ore_kwh": 198.2394
       },
       {
         "time_utc": "2026-12-07T06:00:00Z",
-        "price_ore_kwh": 208.1557
+        "price_ore_kwh": 208.1641
       },
       {
         "time_utc": "2026-12-07T06:15:00Z",
-        "price_ore_kwh": 211.9446
+        "price_ore_kwh": 211.9531
       },
       {
         "time_utc": "2026-12-07T06:30:00Z",
-        "price_ore_kwh": 208.1931
+        "price_ore_kwh": 208.2014
       },
       {
         "time_utc": "2026-12-07T06:45:00Z",
-        "price_ore_kwh": 210.3005
+        "price_ore_kwh": 210.309
       },
       {
         "time_utc": "2026-12-07T07:00:00Z",
-        "price_ore_kwh": 224.2229
+        "price_ore_kwh": 224.2319
       },
       {
         "time_utc": "2026-12-07T07:15:00Z",
-        "price_ore_kwh": 224.0137
+        "price_ore_kwh": 224.0226
       },
       {
         "time_utc": "2026-12-07T07:30:00Z",
-        "price_ore_kwh": 224.3126
+        "price_ore_kwh": 224.3216
       },
       {
         "time_utc": "2026-12-07T07:45:00Z",
-        "price_ore_kwh": 224.3948
+        "price_ore_kwh": 224.4038
       },
       {
         "time_utc": "2026-12-07T08:00:00Z",
-        "price_ore_kwh": 231.7633
+        "price_ore_kwh": 231.7726
       },
       {
         "time_utc": "2026-12-07T08:15:00Z",
-        "price_ore_kwh": 232.0248
+        "price_ore_kwh": 232.0341
       },
       {
         "time_utc": "2026-12-07T08:30:00Z",
-        "price_ore_kwh": 230.1341
+        "price_ore_kwh": 230.1434
       },
       {
         "time_utc": "2026-12-07T08:45:00Z",
-        "price_ore_kwh": 229.2299
+        "price_ore_kwh": 229.2391
       },
       {
         "time_utc": "2026-12-07T09:00:00Z",
-        "price_ore_kwh": 234.7973
+        "price_ore_kwh": 234.8068
       },
       {
         "time_utc": "2026-12-07T09:15:00Z",
-        "price_ore_kwh": 234.5582
+        "price_ore_kwh": 234.5676
       },
       {
         "time_utc": "2026-12-07T09:30:00Z",
-        "price_ore_kwh": 233.9828
+        "price_ore_kwh": 233.9922
       },
       {
         "time_utc": "2026-12-07T09:45:00Z",
-        "price_ore_kwh": 231.2625
+        "price_ore_kwh": 231.2718
       },
       {
         "time_utc": "2026-12-07T10:00:00Z",
-        "price_ore_kwh": 230.9113
+        "price_ore_kwh": 230.9206
       },
       {
         "time_utc": "2026-12-07T10:15:00Z",
-        "price_ore_kwh": 229.7754
+        "price_ore_kwh": 229.7846
       },
       {
         "time_utc": "2026-12-07T10:30:00Z",
-        "price_ore_kwh": 227.8249
+        "price_ore_kwh": 227.8341
       },
       {
         "time_utc": "2026-12-07T10:45:00Z",
-        "price_ore_kwh": 226.7114
+        "price_ore_kwh": 226.7205
       },
       {
         "time_utc": "2026-12-07T11:00:00Z",
-        "price_ore_kwh": 228.0267
+        "price_ore_kwh": 228.0359
       },
       {
         "time_utc": "2026-12-07T11:15:00Z",
-        "price_ore_kwh": 225.2019
+        "price_ore_kwh": 225.2109
       },
       {
         "time_utc": "2026-12-07T11:30:00Z",
-        "price_ore_kwh": 223.9838
+        "price_ore_kwh": 223.9927
       },
       {
         "time_utc": "2026-12-07T11:45:00Z",
-        "price_ore_kwh": 222.377
+        "price_ore_kwh": 222.386
       },
       {
         "time_utc": "2026-12-07T12:00:00Z",
-        "price_ore_kwh": 223.8268
+        "price_ore_kwh": 223.8358
       },
       {
         "time_utc": "2026-12-07T12:15:00Z",
-        "price_ore_kwh": 223.4382
+        "price_ore_kwh": 223.4472
       },
       {
         "time_utc": "2026-12-07T12:30:00Z",
-        "price_ore_kwh": 221.7941
+        "price_ore_kwh": 221.803
       },
       {
         "time_utc": "2026-12-07T12:45:00Z",
-        "price_ore_kwh": 221.824
+        "price_ore_kwh": 221.8329
       },
       {
         "time_utc": "2026-12-07T13:00:00Z",
-        "price_ore_kwh": 222.3023
+        "price_ore_kwh": 222.3112
       },
       {
         "time_utc": "2026-12-07T13:15:00Z",
-        "price_ore_kwh": 222.0931
+        "price_ore_kwh": 222.102
       },
       {
         "time_utc": "2026-12-07T13:30:00Z",
-        "price_ore_kwh": 221.9735
+        "price_ore_kwh": 221.9824
       },
       {
         "time_utc": "2026-12-07T13:45:00Z",
-        "price_ore_kwh": 221.6746
+        "price_ore_kwh": 221.6835
       },
       {
         "time_utc": "2026-12-07T14:00:00Z",
-        "price_ore_kwh": 224.3649
+        "price_ore_kwh": 224.3739
       },
       {
         "time_utc": "2026-12-07T14:15:00Z",
-        "price_ore_kwh": 226.3453
+        "price_ore_kwh": 226.3543
       },
       {
         "time_utc": "2026-12-07T14:30:00Z",
-        "price_ore_kwh": 226.5171
+        "price_ore_kwh": 226.5262
       },
       {
         "time_utc": "2026-12-07T14:45:00Z",
-        "price_ore_kwh": 226.5171
+        "price_ore_kwh": 226.5262
       },
       {
         "time_utc": "2026-12-07T15:00:00Z",
-        "price_ore_kwh": 225.6129
+        "price_ore_kwh": 225.6219
       },
       {
         "time_utc": "2026-12-07T15:15:00Z",
-        "price_ore_kwh": 224.746
+        "price_ore_kwh": 224.755
       },
       {
         "time_utc": "2026-12-07T15:30:00Z",
-        "price_ore_kwh": 224.2154
+        "price_ore_kwh": 224.2244
       },
       {
         "time_utc": "2026-12-07T15:45:00Z",
-        "price_ore_kwh": 224.0286
+        "price_ore_kwh": 224.0376
       },
       {
         "time_utc": "2026-12-07T16:00:00Z",
-        "price_ore_kwh": 221.8464
+        "price_ore_kwh": 221.8553
       },
       {
         "time_utc": "2026-12-07T16:15:00Z",
-        "price_ore_kwh": 221.8913
+        "price_ore_kwh": 221.9002
       },
       {
         "time_utc": "2026-12-07T16:30:00Z",
-        "price_ore_kwh": 220.2846
+        "price_ore_kwh": 220.2934
       },
       {
         "time_utc": "2026-12-07T16:45:00Z",
-        "price_ore_kwh": 219.881
+        "price_ore_kwh": 219.8899
       },
       {
         "time_utc": "2026-12-07T17:00:00Z",
-        "price_ore_kwh": 216.3462
+        "price_ore_kwh": 216.3549
       },
       {
         "time_utc": "2026-12-07T17:15:00Z",
-        "price_ore_kwh": 213.7456
+        "price_ore_kwh": 213.7542
       },
       {
         "time_utc": "2026-12-07T17:30:00Z",
-        "price_ore_kwh": 210.8909
+        "price_ore_kwh": 210.8994
       },
       {
         "time_utc": "2026-12-07T17:45:00Z",
-        "price_ore_kwh": 208.6415
+        "price_ore_kwh": 208.6499
       },
       {
         "time_utc": "2026-12-07T18:00:00Z",
-        "price_ore_kwh": 191.401
+        "price_ore_kwh": 191.4087
       },
       {
         "time_utc": "2026-12-07T18:15:00Z",
-        "price_ore_kwh": 181.8056
+        "price_ore_kwh": 181.8129
       },
       {
         "time_utc": "2026-12-07T18:30:00Z",
-        "price_ore_kwh": 173.2788
+        "price_ore_kwh": 173.2857
       },
       {
         "time_utc": "2026-12-07T18:45:00Z",
-        "price_ore_kwh": 181.9924
+        "price_ore_kwh": 181.9997
       },
       {
         "time_utc": "2026-12-07T19:00:00Z",
-        "price_ore_kwh": 161.404
+        "price_ore_kwh": 161.4105
       },
       {
         "time_utc": "2026-12-07T19:15:00Z",
-        "price_ore_kwh": 166.7622
+        "price_ore_kwh": 166.7689
       },
       {
         "time_utc": "2026-12-07T19:30:00Z",
-        "price_ore_kwh": 165.9028
+        "price_ore_kwh": 165.9095
       },
       {
         "time_utc": "2026-12-07T19:45:00Z",
-        "price_ore_kwh": 167.6067
+        "price_ore_kwh": 167.6134
       },
       {
         "time_utc": "2026-12-07T20:00:00Z",
-        "price_ore_kwh": 152.4139
+        "price_ore_kwh": 152.42
       },
       {
         "time_utc": "2026-12-07T20:15:00Z",
-        "price_ore_kwh": 153.2583
+        "price_ore_kwh": 153.2645
       },
       {
         "time_utc": "2026-12-07T20:30:00Z",
-        "price_ore_kwh": 156.3671
+        "price_ore_kwh": 156.3734
       },
       {
         "time_utc": "2026-12-07T20:45:00Z",
-        "price_ore_kwh": 143.1323
+        "price_ore_kwh": 143.138
       },
       {
         "time_utc": "2026-12-07T21:00:00Z",
-        "price_ore_kwh": 153.8338
+        "price_ore_kwh": 153.8399
       },
       {
         "time_utc": "2026-12-07T21:15:00Z",
-        "price_ore_kwh": 151.5545
+        "price_ore_kwh": 151.5606
       },
       {
         "time_utc": "2026-12-07T21:30:00Z",
-        "price_ore_kwh": 138.3644
+        "price_ore_kwh": 138.37
       },
       {
         "time_utc": "2026-12-07T21:45:00Z",
-        "price_ore_kwh": 121.1315
+        "price_ore_kwh": 121.1363
       },
       {
         "time_utc": "2026-12-07T22:00:00Z",
-        "price_ore_kwh": 120.3767
+        "price_ore_kwh": 120.3815
       },
       {
         "time_utc": "2026-12-07T22:15:00Z",
-        "price_ore_kwh": 107.2465
+        "price_ore_kwh": 107.2508
       },
       {
         "time_utc": "2026-12-07T22:30:00Z",
-        "price_ore_kwh": 107.224
+        "price_ore_kwh": 107.2283
       },
       {
         "time_utc": "2026-12-07T22:45:00Z",
-        "price_ore_kwh": 97.4193
+        "price_ore_kwh": 97.4232
       },
       {
         "time_utc": "2026-12-07T23:00:00Z",
-        "price_ore_kwh": 76.547
+        "price_ore_kwh": 76.55
       },
       {
         "time_utc": "2026-12-07T23:15:00Z",
-        "price_ore_kwh": 76.1584
+        "price_ore_kwh": 76.1614
       },
       {
         "time_utc": "2026-12-07T23:30:00Z",
-        "price_ore_kwh": 78.0266
+        "price_ore_kwh": 78.0298
       },
       {
         "time_utc": "2026-12-07T23:45:00Z",
-        "price_ore_kwh": 70.3667
+        "price_ore_kwh": 70.3695
       },
       {
         "time_utc": "2026-12-08T00:00:00Z",
-        "price_ore_kwh": 35.7438
+        "price_ore_kwh": 35.7453
       },
       {
         "time_utc": "2026-12-08T00:15:00Z",
-        "price_ore_kwh": 71.3756
+        "price_ore_kwh": 71.3784
       },
       {
         "time_utc": "2026-12-08T00:30:00Z",
-        "price_ore_kwh": 64.3882
+        "price_ore_kwh": 64.3908
       },
       {
         "time_utc": "2026-12-08T00:45:00Z",
-        "price_ore_kwh": 64.8665
+        "price_ore_kwh": 64.8691
       },
       {
         "time_utc": "2026-12-08T01:00:00Z",
-        "price_ore_kwh": 48.0296
+        "price_ore_kwh": 48.0315
       },
       {
         "time_utc": "2026-12-08T01:15:00Z",
-        "price_ore_kwh": 61.8175
+        "price_ore_kwh": 61.82
       },
       {
         "time_utc": "2026-12-08T01:30:00Z",
-        "price_ore_kwh": 63.4242
+        "price_ore_kwh": 63.4267
       },
       {
         "time_utc": "2026-12-08T01:45:00Z",
-        "price_ore_kwh": 42.7237
+        "price_ore_kwh": 42.7254
       },
       {
         "time_utc": "2026-12-08T02:00:00Z",
-        "price_ore_kwh": 78.1537
+        "price_ore_kwh": 78.1568
       },
       {
         "time_utc": "2026-12-08T02:15:00Z",
-        "price_ore_kwh": 75.5007
+        "price_ore_kwh": 75.5038
       },
       {
         "time_utc": "2026-12-08T02:30:00Z",
-        "price_ore_kwh": 56.7134
+        "price_ore_kwh": 56.7156
       },
       {
         "time_utc": "2026-12-08T02:45:00Z",
-        "price_ore_kwh": 32.3361
+        "price_ore_kwh": 32.3374
       },
       {
         "time_utc": "2026-12-08T03:00:00Z",
-        "price_ore_kwh": 26.7612
+        "price_ore_kwh": 26.7622
       },
       {
         "time_utc": "2026-12-08T03:15:00Z",
-        "price_ore_kwh": 26.7612
+        "price_ore_kwh": 26.7622
       },
       {
         "time_utc": "2026-12-08T03:30:00Z",
-        "price_ore_kwh": 34.9143
+        "price_ore_kwh": 34.9157
       },
       {
         "time_utc": "2026-12-08T03:45:00Z",
-        "price_ore_kwh": 34.4809
+        "price_ore_kwh": 34.4823
       },
       {
         "time_utc": "2026-12-08T04:00:00Z",
-        "price_ore_kwh": 25.274
+        "price_ore_kwh": 25.275
       },
       {
         "time_utc": "2026-12-08T04:15:00Z",
-        "price_ore_kwh": 32.0222
+        "price_ore_kwh": 32.0235
       },
       {
         "time_utc": "2026-12-08T04:30:00Z",
-        "price_ore_kwh": 70.688
+        "price_ore_kwh": 70.6909
       },
       {
         "time_utc": "2026-12-08T04:45:00Z",
-        "price_ore_kwh": 87.7716
+        "price_ore_kwh": 87.7751
       },
       {
         "time_utc": "2026-12-08T05:00:00Z",
-        "price_ore_kwh": 62.9833
+        "price_ore_kwh": 62.9858
       },
       {
         "time_utc": "2026-12-08T05:15:00Z",
-        "price_ore_kwh": 95.3343
+        "price_ore_kwh": 95.3382
       },
       {
         "time_utc": "2026-12-08T05:30:00Z",
-        "price_ore_kwh": 124.2253
+        "price_ore_kwh": 124.2303
       },
       {
         "time_utc": "2026-12-08T05:45:00Z",
-        "price_ore_kwh": 142.8857
+        "price_ore_kwh": 142.8914
       },
       {
         "time_utc": "2026-12-08T06:00:00Z",
-        "price_ore_kwh": 143.4536
+        "price_ore_kwh": 143.4594
       },
       {
         "time_utc": "2026-12-08T06:15:00Z",
-        "price_ore_kwh": 148.3934
+        "price_ore_kwh": 148.3993
       },
       {
         "time_utc": "2026-12-08T06:30:00Z",
-        "price_ore_kwh": 163.1976
+        "price_ore_kwh": 163.2041
       },
       {
         "time_utc": "2026-12-08T06:45:00Z",
-        "price_ore_kwh": 174.2876
+        "price_ore_kwh": 174.2946
       },
       {
         "time_utc": "2026-12-08T07:00:00Z",
-        "price_ore_kwh": 188.4492
+        "price_ore_kwh": 188.4567
       },
       {
         "time_utc": "2026-12-08T07:15:00Z",
-        "price_ore_kwh": 193.9942
+        "price_ore_kwh": 194.002
       },
       {
         "time_utc": "2026-12-08T07:30:00Z",
-        "price_ore_kwh": 199.9802
+        "price_ore_kwh": 199.9882
       },
       {
         "time_utc": "2026-12-08T07:45:00Z",
-        "price_ore_kwh": 216.8395
+        "price_ore_kwh": 216.8482
       },
       {
         "time_utc": "2026-12-08T08:00:00Z",
-        "price_ore_kwh": 218.207
+        "price_ore_kwh": 218.2158
       },
       {
         "time_utc": "2026-12-08T08:15:00Z",
-        "price_ore_kwh": 222.392
+        "price_ore_kwh": 222.4009
       },
       {
         "time_utc": "2026-12-08T08:30:00Z",
-        "price_ore_kwh": 221.9735
+        "price_ore_kwh": 221.9824
       },
       {
         "time_utc": "2026-12-08T08:45:00Z",
-        "price_ore_kwh": 219.6792
+        "price_ore_kwh": 219.6881
       },
       {
         "time_utc": "2026-12-08T09:00:00Z",
-        "price_ore_kwh": 230.3882
+        "price_ore_kwh": 230.3975
       },
       {
         "time_utc": "2026-12-08T09:15:00Z",
-        "price_ore_kwh": 232.5703
+        "price_ore_kwh": 232.5797
       },
       {
         "time_utc": "2026-12-08T09:30:00Z",
-        "price_ore_kwh": 227.1972
+        "price_ore_kwh": 227.2063
       },
       {
         "time_utc": "2026-12-08T09:45:00Z",
-        "price_ore_kwh": 227.6755
+        "price_ore_kwh": 227.6846
       },
       {
         "time_utc": "2026-12-08T10:00:00Z",
-        "price_ore_kwh": 225.6876
+        "price_ore_kwh": 225.6967
       },
       {
         "time_utc": "2026-12-08T10:15:00Z",
-        "price_ore_kwh": 221.697
+        "price_ore_kwh": 221.7059
       },
       {
         "time_utc": "2026-12-08T10:30:00Z",
-        "price_ore_kwh": 224.2229
+        "price_ore_kwh": 224.2319
       },
       {
         "time_utc": "2026-12-08T10:45:00Z",
-        "price_ore_kwh": 225.1197
+        "price_ore_kwh": 225.1287
       },
       {
         "time_utc": "2026-12-08T11:00:00Z",
-        "price_ore_kwh": 223.7073
+        "price_ore_kwh": 223.7162
       },
       {
         "time_utc": "2026-12-08T11:15:00Z",
-        "price_ore_kwh": 222.3098
+        "price_ore_kwh": 222.3187
       },
       {
         "time_utc": "2026-12-08T11:30:00Z",
-        "price_ore_kwh": 224.5966
+        "price_ore_kwh": 224.6056
       },
       {
         "time_utc": "2026-12-08T11:45:00Z",
-        "price_ore_kwh": 222.3397
+        "price_ore_kwh": 222.3486
       },
       {
         "time_utc": "2026-12-08T12:00:00Z",
-        "price_ore_kwh": 218.9469
+        "price_ore_kwh": 218.9557
       },
       {
         "time_utc": "2026-12-08T12:15:00Z",
-        "price_ore_kwh": 224.1183
+        "price_ore_kwh": 224.1273
       },
       {
         "time_utc": "2026-12-08T12:30:00Z",
-        "price_ore_kwh": 225.6727
+        "price_ore_kwh": 225.6817
       },
       {
         "time_utc": "2026-12-08T12:45:00Z",
-        "price_ore_kwh": 224.9179
+        "price_ore_kwh": 224.9269
       },
       {
         "time_utc": "2026-12-08T13:00:00Z",
-        "price_ore_kwh": 218.0426
+        "price_ore_kwh": 218.0514
       },
       {
         "time_utc": "2026-12-08T13:15:00Z",
-        "price_ore_kwh": 225.299
+        "price_ore_kwh": 225.3081
       },
       {
         "time_utc": "2026-12-08T13:30:00Z",
-        "price_ore_kwh": 241.7996
+        "price_ore_kwh": 241.8093
       },
       {
         "time_utc": "2026-12-08T13:45:00Z",
-        "price_ore_kwh": 252.9719
+        "price_ore_kwh": 252.9821
       },
       {
         "time_utc": "2026-12-08T14:00:00Z",
-        "price_ore_kwh": 228.4078
+        "price_ore_kwh": 228.417
       },
       {
         "time_utc": "2026-12-08T14:15:00Z",
-        "price_ore_kwh": 236.845
+        "price_ore_kwh": 236.8545
       },
       {
         "time_utc": "2026-12-08T14:30:00Z",
-        "price_ore_kwh": 247.8827
+        "price_ore_kwh": 247.8927
       },
       {
         "time_utc": "2026-12-08T14:45:00Z",
-        "price_ore_kwh": 254.7057
+        "price_ore_kwh": 254.7159
       },
       {
         "time_utc": "2026-12-08T15:00:00Z",
-        "price_ore_kwh": 241.1794
+        "price_ore_kwh": 241.189
       },
       {
         "time_utc": "2026-12-08T15:15:00Z",
-        "price_ore_kwh": 244.759
+        "price_ore_kwh": 244.7688
       },
       {
         "time_utc": "2026-12-08T15:30:00Z",
-        "price_ore_kwh": 255.7295
+        "price_ore_kwh": 255.7398
       },
       {
         "time_utc": "2026-12-08T15:45:00Z",
-        "price_ore_kwh": 270.1002
+        "price_ore_kwh": 270.1111
       },
       {
         "time_utc": "2026-12-08T16:00:00Z",
-        "price_ore_kwh": 240.0285
+        "price_ore_kwh": 240.0381
       },
       {
         "time_utc": "2026-12-08T16:15:00Z",
-        "price_ore_kwh": 239.5502
+        "price_ore_kwh": 239.5598
       },
       {
         "time_utc": "2026-12-08T16:30:00Z",
-        "price_ore_kwh": 237.7268
+        "price_ore_kwh": 237.7363
       },
       {
         "time_utc": "2026-12-08T16:45:00Z",
-        "price_ore_kwh": 233.4223
+        "price_ore_kwh": 233.4317
       },
       {
         "time_utc": "2026-12-08T17:00:00Z",
-        "price_ore_kwh": 232.6376
+        "price_ore_kwh": 232.6469
       },
       {
         "time_utc": "2026-12-08T17:15:00Z",
-        "price_ore_kwh": 232.1967
+        "price_ore_kwh": 232.206
       },
       {
         "time_utc": "2026-12-08T17:30:00Z",
-        "price_ore_kwh": 227.9819
+        "price_ore_kwh": 227.991
       },
       {
         "time_utc": "2026-12-08T17:45:00Z",
-        "price_ore_kwh": 223.6026
+        "price_ore_kwh": 223.6116
       },
       {
         "time_utc": "2026-12-08T18:00:00Z",
-        "price_ore_kwh": 224.6414
+        "price_ore_kwh": 224.6504
       },
       {
         "time_utc": "2026-12-08T18:15:00Z",
-        "price_ore_kwh": 225.1496
+        "price_ore_kwh": 225.1586
       },
       {
         "time_utc": "2026-12-08T18:30:00Z",
-        "price_ore_kwh": 222.534
+        "price_ore_kwh": 222.5429
       },
       {
         "time_utc": "2026-12-08T18:45:00Z",
-        "price_ore_kwh": 216.959
+        "price_ore_kwh": 216.9678
       },
       {
         "time_utc": "2026-12-08T19:00:00Z",
-        "price_ore_kwh": 224.0435
+        "price_ore_kwh": 224.0525
       },
       {
         "time_utc": "2026-12-08T19:15:00Z",
-        "price_ore_kwh": 220.576
+        "price_ore_kwh": 220.5849
       },
       {
         "time_utc": "2026-12-08T19:30:00Z",
-        "price_ore_kwh": 217.9754
+        "price_ore_kwh": 217.9841
       },
       {
         "time_utc": "2026-12-08T19:45:00Z",
-        "price_ore_kwh": 209.4336
+        "price_ore_kwh": 209.442
       },
       {
         "time_utc": "2026-12-08T20:00:00Z",
-        "price_ore_kwh": 212.5424
+        "price_ore_kwh": 212.551
       },
       {
         "time_utc": "2026-12-08T20:15:00Z",
-        "price_ore_kwh": 199.4944
+        "price_ore_kwh": 199.5024
       },
       {
         "time_utc": "2026-12-08T20:30:00Z",
-        "price_ore_kwh": 180.4754
+        "price_ore_kwh": 180.4826
       },
       {
         "time_utc": "2026-12-08T20:45:00Z",
-        "price_ore_kwh": 165.2751
+        "price_ore_kwh": 165.2817
       },
       {
         "time_utc": "2026-12-08T21:00:00Z",
-        "price_ore_kwh": 182.2614
+        "price_ore_kwh": 182.2688
       },
       {
         "time_utc": "2026-12-08T21:15:00Z",
-        "price_ore_kwh": 165.8954
+        "price_ore_kwh": 165.902
       },
       {
         "time_utc": "2026-12-08T21:30:00Z",
-        "price_ore_kwh": 162.2261
+        "price_ore_kwh": 162.2326
       },
       {
         "time_utc": "2026-12-08T21:45:00Z",
-        "price_ore_kwh": 160.7987
+        "price_ore_kwh": 160.8051
       },
       {
         "time_utc": "2026-12-08T22:00:00Z",
-        "price_ore_kwh": 166.8145
+        "price_ore_kwh": 166.8212
       },
       {
         "time_utc": "2026-12-08T22:15:00Z",
-        "price_ore_kwh": 160.029
+        "price_ore_kwh": 160.0354
       },
       {
         "time_utc": "2026-12-08T22:30:00Z",
-        "price_ore_kwh": 144.2084
+        "price_ore_kwh": 144.2142
       },
       {
         "time_utc": "2026-12-08T22:45:00Z",
-        "price_ore_kwh": 133.0137
+        "price_ore_kwh": 133.0191
+      },
+      {
+        "time_utc": "2026-12-08T23:00:00Z",
+        "price_ore_kwh": 108.8874
+      },
+      {
+        "time_utc": "2026-12-08T23:15:00Z",
+        "price_ore_kwh": 122.2424
+      },
+      {
+        "time_utc": "2026-12-08T23:30:00Z",
+        "price_ore_kwh": 120.5459
+      },
+      {
+        "time_utc": "2026-12-08T23:45:00Z",
+        "price_ore_kwh": 110.5017
+      },
+      {
+        "time_utc": "2026-12-09T00:00:00Z",
+        "price_ore_kwh": 122.3022
+      },
+      {
+        "time_utc": "2026-12-09T00:15:00Z",
+        "price_ore_kwh": 111.1519
+      },
+      {
+        "time_utc": "2026-12-09T00:30:00Z",
+        "price_ore_kwh": 112.3028
+      },
+      {
+        "time_utc": "2026-12-09T00:45:00Z",
+        "price_ore_kwh": 115.3818
+      },
+      {
+        "time_utc": "2026-12-09T01:00:00Z",
+        "price_ore_kwh": 116.032
+      },
+      {
+        "time_utc": "2026-12-09T01:15:00Z",
+        "price_ore_kwh": 114.4327
+      },
+      {
+        "time_utc": "2026-12-09T01:30:00Z",
+        "price_ore_kwh": 122.5563
+      },
+      {
+        "time_utc": "2026-12-09T01:45:00Z",
+        "price_ore_kwh": 121.4203
+      },
+      {
+        "time_utc": "2026-12-09T02:00:00Z",
+        "price_ore_kwh": 108.8949
+      },
+      {
+        "time_utc": "2026-12-09T02:15:00Z",
+        "price_ore_kwh": 112.9754
+      },
+      {
+        "time_utc": "2026-12-09T02:30:00Z",
+        "price_ore_kwh": 114.4103
+      },
+      {
+        "time_utc": "2026-12-09T02:45:00Z",
+        "price_ore_kwh": 113.9021
+      },
+      {
+        "time_utc": "2026-12-09T03:00:00Z",
+        "price_ore_kwh": 113.3491
+      },
+      {
+        "time_utc": "2026-12-09T03:15:00Z",
+        "price_ore_kwh": 114.8961
+      },
+      {
+        "time_utc": "2026-12-09T03:30:00Z",
+        "price_ore_kwh": 114.3057
+      },
+      {
+        "time_utc": "2026-12-09T03:45:00Z",
+        "price_ore_kwh": 117.3772
+      },
+      {
+        "time_utc": "2026-12-09T04:00:00Z",
+        "price_ore_kwh": 114.6868
+      },
+      {
+        "time_utc": "2026-12-09T04:15:00Z",
+        "price_ore_kwh": 118.1021
+      },
+      {
+        "time_utc": "2026-12-09T04:30:00Z",
+        "price_ore_kwh": 122.6161
+      },
+      {
+        "time_utc": "2026-12-09T04:45:00Z",
+        "price_ore_kwh": 124.2826
+      },
+      {
+        "time_utc": "2026-12-09T05:00:00Z",
+        "price_ore_kwh": 122.0107
+      },
+      {
+        "time_utc": "2026-12-09T05:15:00Z",
+        "price_ore_kwh": 132.0774
+      },
+      {
+        "time_utc": "2026-12-09T05:30:00Z",
+        "price_ore_kwh": 152.1509
+      },
+      {
+        "time_utc": "2026-12-09T05:45:00Z",
+        "price_ore_kwh": 168.6597
+      },
+      {
+        "time_utc": "2026-12-09T06:00:00Z",
+        "price_ore_kwh": 162.6212
+      },
+      {
+        "time_utc": "2026-12-09T06:15:00Z",
+        "price_ore_kwh": 177.0598
+      },
+      {
+        "time_utc": "2026-12-09T06:30:00Z",
+        "price_ore_kwh": 183.3449
+      },
+      {
+        "time_utc": "2026-12-09T06:45:00Z",
+        "price_ore_kwh": 185.3179
+      },
+      {
+        "time_utc": "2026-12-09T07:00:00Z",
+        "price_ore_kwh": 179.7427
+      },
+      {
+        "time_utc": "2026-12-09T07:15:00Z",
+        "price_ore_kwh": 182.8068
+      },
+      {
+        "time_utc": "2026-12-09T07:30:00Z",
+        "price_ore_kwh": 178.8011
+      },
+      {
+        "time_utc": "2026-12-09T07:45:00Z",
+        "price_ore_kwh": 180.3929
+      },
+      {
+        "time_utc": "2026-12-09T08:00:00Z",
+        "price_ore_kwh": 179.5484
+      },
+      {
+        "time_utc": "2026-12-09T08:15:00Z",
+        "price_ore_kwh": 182.9414
+      },
+      {
+        "time_utc": "2026-12-09T08:30:00Z",
+        "price_ore_kwh": 185.019
+      },
+      {
+        "time_utc": "2026-12-09T08:45:00Z",
+        "price_ore_kwh": 187.5823
+      },
+      {
+        "time_utc": "2026-12-09T09:00:00Z",
+        "price_ore_kwh": 188.4119
+      },
+      {
+        "time_utc": "2026-12-09T09:15:00Z",
+        "price_ore_kwh": 186.6855
+      },
+      {
+        "time_utc": "2026-12-09T09:30:00Z",
+        "price_ore_kwh": 183.741
+      },
+      {
+        "time_utc": "2026-12-09T09:45:00Z",
+        "price_ore_kwh": 183.472
+      },
+      {
+        "time_utc": "2026-12-09T10:00:00Z",
+        "price_ore_kwh": 179.683
+      },
+      {
+        "time_utc": "2026-12-09T10:15:00Z",
+        "price_ore_kwh": 183.7186
+      },
+      {
+        "time_utc": "2026-12-09T10:30:00Z",
+        "price_ore_kwh": 180.5573
+      },
+      {
+        "time_utc": "2026-12-09T10:45:00Z",
+        "price_ore_kwh": 180.2659
+      },
+      {
+        "time_utc": "2026-12-09T11:00:00Z",
+        "price_ore_kwh": 181.2823
+      },
+      {
+        "time_utc": "2026-12-09T11:15:00Z",
+        "price_ore_kwh": 182.4481
+      },
+      {
+        "time_utc": "2026-12-09T11:30:00Z",
+        "price_ore_kwh": 183.2702
+      },
+      {
+        "time_utc": "2026-12-09T11:45:00Z",
+        "price_ore_kwh": 182.2239
+      },
+      {
+        "time_utc": "2026-12-09T12:00:00Z",
+        "price_ore_kwh": 181.8652
+      },
+      {
+        "time_utc": "2026-12-09T12:15:00Z",
+        "price_ore_kwh": 180.1911
+      },
+      {
+        "time_utc": "2026-12-09T12:30:00Z",
+        "price_ore_kwh": 179.81
+      },
+      {
+        "time_utc": "2026-12-09T12:45:00Z",
+        "price_ore_kwh": 178.3153
+      },
+      {
+        "time_utc": "2026-12-09T13:00:00Z",
+        "price_ore_kwh": 174.5263
+      },
+      {
+        "time_utc": "2026-12-09T13:15:00Z",
+        "price_ore_kwh": 177.4783
+      },
+      {
+        "time_utc": "2026-12-09T13:30:00Z",
+        "price_ore_kwh": 178.4573
+      },
+      {
+        "time_utc": "2026-12-09T13:45:00Z",
+        "price_ore_kwh": 178.0687
+      },
+      {
+        "time_utc": "2026-12-09T14:00:00Z",
+        "price_ore_kwh": 174.9971
+      },
+      {
+        "time_utc": "2026-12-09T14:15:00Z",
+        "price_ore_kwh": 175.879
+      },
+      {
+        "time_utc": "2026-12-09T14:30:00Z",
+        "price_ore_kwh": 177.7922
+      },
+      {
+        "time_utc": "2026-12-09T14:45:00Z",
+        "price_ore_kwh": 179.4064
+      },
+      {
+        "time_utc": "2026-12-09T15:00:00Z",
+        "price_ore_kwh": 174.8178
+      },
+      {
+        "time_utc": "2026-12-09T15:15:00Z",
+        "price_ore_kwh": 179.668
+      },
+      {
+        "time_utc": "2026-12-09T15:30:00Z",
+        "price_ore_kwh": 186.1175
+      },
+      {
+        "time_utc": "2026-12-09T15:45:00Z",
+        "price_ore_kwh": 188.3222
+      },
+      {
+        "time_utc": "2026-12-09T16:00:00Z",
+        "price_ore_kwh": 184.9143
+      },
+      {
+        "time_utc": "2026-12-09T16:15:00Z",
+        "price_ore_kwh": 188.7332
+      },
+      {
+        "time_utc": "2026-12-09T16:30:00Z",
+        "price_ore_kwh": 188.24
+      },
+      {
+        "time_utc": "2026-12-09T16:45:00Z",
+        "price_ore_kwh": 186.14
+      },
+      {
+        "time_utc": "2026-12-09T17:00:00Z",
+        "price_ore_kwh": 188.1503
+      },
+      {
+        "time_utc": "2026-12-09T17:15:00Z",
+        "price_ore_kwh": 186.3567
+      },
+      {
+        "time_utc": "2026-12-09T17:30:00Z",
+        "price_ore_kwh": 180.0043
+      },
+      {
+        "time_utc": "2026-12-09T17:45:00Z",
+        "price_ore_kwh": 175.9014
+      },
+      {
+        "time_utc": "2026-12-09T18:00:00Z",
+        "price_ore_kwh": 186.14
+      },
+      {
+        "time_utc": "2026-12-09T18:15:00Z",
+        "price_ore_kwh": 179.3392
+      },
+      {
+        "time_utc": "2026-12-09T18:30:00Z",
+        "price_ore_kwh": 173.9733
+      },
+      {
+        "time_utc": "2026-12-09T18:45:00Z",
+        "price_ore_kwh": 168.1889
+      },
+      {
+        "time_utc": "2026-12-09T19:00:00Z",
+        "price_ore_kwh": 173.8537
+      },
+      {
+        "time_utc": "2026-12-09T19:15:00Z",
+        "price_ore_kwh": 169.1903
+      },
+      {
+        "time_utc": "2026-12-09T19:30:00Z",
+        "price_ore_kwh": 165.2219
+      },
+      {
+        "time_utc": "2026-12-09T19:45:00Z",
+        "price_ore_kwh": 164.0785
+      },
+      {
+        "time_utc": "2026-12-09T20:00:00Z",
+        "price_ore_kwh": 164.1682
+      },
+      {
+        "time_utc": "2026-12-09T20:15:00Z",
+        "price_ore_kwh": 160.7902
+      },
+      {
+        "time_utc": "2026-12-09T20:30:00Z",
+        "price_ore_kwh": 153.7503
+      },
+      {
+        "time_utc": "2026-12-09T20:45:00Z",
+        "price_ore_kwh": 142.6747
+      },
+      {
+        "time_utc": "2026-12-09T21:00:00Z",
+        "price_ore_kwh": 156.2837
+      },
+      {
+        "time_utc": "2026-12-09T21:15:00Z",
+        "price_ore_kwh": 146.3815
+      },
+      {
+        "time_utc": "2026-12-09T21:30:00Z",
+        "price_ore_kwh": 143.8704
+      },
+      {
+        "time_utc": "2026-12-09T21:45:00Z",
+        "price_ore_kwh": 132.3091
+      },
+      {
+        "time_utc": "2026-12-09T22:00:00Z",
+        "price_ore_kwh": 135.4853
+      },
+      {
+        "time_utc": "2026-12-09T22:15:00Z",
+        "price_ore_kwh": 125.456
+      },
+      {
+        "time_utc": "2026-12-09T22:30:00Z",
+        "price_ore_kwh": 124.7684
+      },
+      {
+        "time_utc": "2026-12-09T22:45:00Z",
+        "price_ore_kwh": 121.5623
       }
     ]
   },
@@ -2326,10 +3478,10 @@
     "tomorrow_date": "2026-12-09",
     "tomorrow_expected_intervals": 96,
     "tomorrow_counts": {
-      "DK1": 0,
-      "DK2": 0,
-      "SE4": 0
+      "DK1": 96,
+      "DK2": 96,
+      "SE4": 96
     },
-    "tomorrow_complete": false
+    "tomorrow_complete": true
   }
 }
