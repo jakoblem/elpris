@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:54:40Z",
+  "generated_at": "2027-01-02T06:51:44Z",
   "source": "Energinet Energi Data Service / DatahubPricelist",
   "unit": "ore_per_kwh_ex_vat",
   "method": "Unweighted hourly median across available selected grid companies",
@@ -106,7 +106,7 @@
         },
         {
           "valid_from": "2027-04-01T00:00:00+02:00",
-          "valid_to": "2027-06-30T00:00:00+02:00",
+          "valid_to": "2027-07-01T00:00:00+02:00",
           "hourly_ex_vat_ore": [
             12.3319,
             12.3319,
@@ -1475,7 +1475,7 @@
         },
         {
           "valid_from": "2027-04-01T00:00:00+02:00",
-          "valid_to": "2027-06-30T00:00:00+02:00",
+          "valid_to": "2027-07-01T00:00:00+02:00",
           "hourly_ex_vat_ore": [
             11.5933,
             11.5933,
